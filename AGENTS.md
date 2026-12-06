@@ -36,3 +36,6 @@
 - Stage names must identify a business action or outcome, not merely a brand. Keep button titles, accessibility labels and detail data aligned. Show X.Y.1 process group and X.Y.2 document group explicitly.
 - Domestic and international sourcing remain independent branches. Research and administrative preparation may overlap. Import approval precedes commercial shipment; tax obligations begin when legally applicable, not at launch.
 - Opus and Neon independent review handoff: REVIEW.md; do not represent a pending external review as approved.
+
+## Independent AI R&D branch
+- AI.* references are independent and stable; keep AI pages and tests under their own namespace. The nine business groups and 24 business stages must remain unchanged by AI-only changes. No arrows or dependencies between AI R&D and registration, procurement, launch or compliance. AI data access is approved read-only; do not publish private datasets, weights or credentials. Keep AI stages planned until verified. Publish ai/index.html with the business roadmap; test both at 320, 390 and 1280px. Separate AI draw.io source lives at ai/roadmap.drawio.
