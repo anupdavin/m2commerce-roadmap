@@ -13,7 +13,7 @@ const hit=hits.nth(i), id=await hit.getAttribute('aria-controls'), detail=page.l
 assert.equal(await detail.isVisible(),false);await hit.click();assert.ok(await detail.isVisible());assert.equal(await hit.getAttribute('aria-expanded'),'true');
 assert.ok(await detail.evaluate(n=>n.previousElementSibling===n.parentElement.querySelector('.hit')));
 const expected=await page.evaluate(index=>stageIds[index]+" · "+data[index][0],i);
-assert.equal(await detail.locator('[data-part="detail-title"]').innerText(),expected);
+assert.equal(await detail.locator('[data-part="detail-title"]').textContent(),expected);assert.equal(await detail.locator('.panel-head').isVisible(),false);assert.equal(await detail.evaluate(n=>getComputedStyle(n).position),'static');
 const refs=await detail.locator('.item-ref').allTextContents();const prefix=await page.evaluate(index=>stageIds[index]+".",i);assert.equal(new Set(refs).size,refs.length);assert.ok(refs.every(r=>r.startsWith(prefix)));
 const nodes=detail.locator('.flow-node:visible');const expectedNodes=await page.evaluate(index=>index===gstIndex?gstForms.length+1:data[index][4].length+1,i);assert.equal(await nodes.count(),expectedNodes);
 assert.ok(await nodes.evaluateAll(ns=>ns.every(n=>getComputedStyle(n).textAlign==='center'&&n.scrollWidth<=n.clientWidth+1)));
@@ -26,6 +26,6 @@ await hit.click();assert.equal(await detail.isVisible(),false);assert.equal(awai
 }
 await hits.nth(0).focus();await page.keyboard.press('Enter');await hits.nth(1).click();assert.equal(await page.locator('.inline-detail:visible').count(),2);
 const group=page.locator('.group-toggle').first();await group.click();assert.equal(await page.locator('.inline-detail:visible').count(),0);await group.click();assert.equal(await page.locator('.inline-detail:visible').count(),2);
-assert.equal(await page.locator('.group-toggle').count(),9);assert.ok(await page.evaluate(()=>{const ids=[...document.querySelectorAll('[id]')].map(n=>n.id);return ids.length===new Set(ids).size;}));assert.deepEqual(errors,[]);await page.close();
+assert.equal(await page.locator('.group-toggle').count(),9);await page.getByRole('button',{name:'＋ Expand all stages',exact:true}).click();assert.equal(await page.locator('.inline-detail:visible').count(),24);await page.getByRole('button',{name:'− Collapse all stages',exact:true}).click();assert.equal(await page.locator('.inline-detail:visible').count(),0);assert.ok(await page.evaluate(()=>{const ids=[...document.querySelectorAll('[id]')].map(n=>n.id);return ids.length===new Set(ids).size;}));assert.deepEqual(errors,[]);await page.close();
 }
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

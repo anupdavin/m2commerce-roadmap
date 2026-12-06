@@ -24,3 +24,5 @@
 - No dialogs, pop-ups, overlays or modal detail navigation. Every stage expands immediately below its own node in normal document flow; repeated activation collapses it. Multiple stages may stay open independently.
 - Section heading toggles its entire group without resetting child state. Show explicit expand/collapse indicators and maintain aria-expanded/aria-controls. Preserve all IDs, links and status colors.
 - Browser tests at 320, 390 and 1280px must cover every stage, group toggle, keyboard, simultaneous expansion, no duplicate DOM IDs, no horizontal overflow, and GST nested fields. Existing pre-commit and Pages CI must run the updated tests.
+
+- Revision 3 visual contract: expanded details are continuous graph branches, not dialog-shaped panels. No repeated detail heading or nested panel border. Add a visible release marker and global expand/collapse controls. Verify actual deployed URL and run post-deployment browser smoke test, not just local file tests.

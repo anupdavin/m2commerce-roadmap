@@ -21,3 +21,5 @@ test('script syntax and stage mappings',()=>{
 test('stable numbered groups and stage IDs',()=>{const ids=JSON.parse(html.match(/const stageIds=(\[.*?\]);/)[1]);const rendered=[...html.matchAll(/data-step-id="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(rendered,ids);assert.equal(new Set(ids).size,24);assert.equal((html.match(/data-group-id="/g)||[]).length,9);assert.ok(ids.every(id=>/^\d+\.\d+$/.test(id)));assert.ok(html.includes('stageIds[i]+".1."'));assert.ok(html.includes('stageIds[i]+".2."'));});
 
 test('inline expansion contract',()=>{assert.ok(html.includes('<template id="detail-template">'));assert.ok(!html.includes('<dialog'));assert.ok(!html.includes('showModal('));assert.ok(html.includes('aria-expanded'));assert.ok(html.includes('group-toggle'));assert.ok(html.includes('wrap.append(detail)'));});
+
+test('continuous inline graph has global toggles and release marker',()=>{assert.ok(html.includes('revision 3'));assert.ok(html.includes('Expand all stages'));assert.ok(html.includes('Collapse all stages'));assert.ok(!html.includes('showModal('));});
