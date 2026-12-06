@@ -9,13 +9,18 @@
 - No private identifiers, consent letters, tax documents or credentials in this public repo.
 
 ## Development and verification hook
-1. Read this file before modifying the roadmap. Inspect the existing stage data and SVG hit indices.
+1. Read this file before modifying the roadmap. Inspect the existing stage data and permanent task IDs.
 2. Run npm install, then npx playwright install chromium, then npm test. Run npm run preview for local review.
 3. Install the tracked local hook with npm run hooks:install. The pre-commit hook runs the same tests; CI is the mandatory independent gate even for API commits.
-4. Review mobile and desktop screenshots generated in test-results/ for every stage (not only newly modified stages). Verify the live deployment and never mistake a successful commit for a successful release. Test every stage, next/previous, keyboard open/close, REG-01 expansion, HSN link and absence of overflow.
+4. Review mobile and desktop screenshots generated in test-results/ for every stage (not only newly modified stages). Verify the live deployment and never mistake a successful commit for a successful release. Test every stage, inline expand/collapse, independent multiple open stages, group collapse/restore, keyboard activation, REG-01 expansion, HSN link and absence of overflow.
 5. Never publish if tests fail. Confirm GitHub Pages workflow success before reporting the new site as live.
 
 ## Permanent task-reference contract
 - IDs 1.1, 1.2, 2.1, 2.2, 2.3, 3.1, 4.1, 4.2, 4.3, 5.1, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 7.1, 8.1, 8.2, 8.3, 9.1, 9.2 are stable stage identifiers, never reuse or renumber them. Section numbers are fixed. Append new IDs without shifting existing references.
 - Stage X.Y process steps use X.Y.1.N, documents X.Y.2.N, outcome X.Y.3, GST form fields X.Y.1.N.M. Existing sub-item IDs must not be reassigned; append new items or retain retired placeholders. All user requests and test cases should cite these IDs.
 - Keep the outer nine groups, arrows and parallel sourcing / marketplace branches. Validate every ID and status in structural and browser checks before release. Update draw.io representation when changing graph structure.
+
+## Inline interaction contract (mandatory)
+- No dialogs, pop-ups, overlays or modal detail navigation. Every stage expands immediately below its own node in normal document flow; repeated activation collapses it. Multiple stages may stay open independently.
+- Section heading toggles its entire group without resetting child state. Show explicit expand/collapse indicators and maintain aria-expanded/aria-controls. Preserve all IDs, links and status colors.
+- Browser tests at 320, 390 and 1280px must cover every stage, group toggle, keyboard, simultaneous expansion, no duplicate DOM IDs, no horizontal overflow, and GST nested fields. Existing pre-commit and Pages CI must run the updated tests.
