@@ -17,7 +17,7 @@ assert.equal(await detail.locator('[data-part="detail-title"]').textContent(),ex
 const refs=await detail.locator('.item-ref').allTextContents();const prefix=await page.evaluate(index=>stageIds[index]+".",i);assert.equal(new Set(refs).size,refs.length);assert.ok(refs.every(r=>r.startsWith(prefix)));
 const inventory=require('./task-refs.json');assert.deepEqual([...refs].sort(),inventory.filter(r=>r.startsWith(prefix)).sort(),'Missing or extra references: '+prefix);
 assert.ok((await detail.locator('[data-part="flow-heading"]').textContent()).startsWith(prefix+'1 ·'));assert.ok((await detail.locator('[data-part="requirements"] summary').textContent()).startsWith(prefix+'2 ·'));if(i!==6){const actual=await detail.locator('[data-part="steps"] .flow-node:not(.flow-outcome) .item-ref').allTextContents();const ordered=await page.evaluate(index=>(executionOrder[stageIds[index]]||data[index][4].map((_,j)=>j+1)).map(n=>stageIds[index]+'.1.'+n),i);assert.deepEqual(actual,ordered);}
-const nodes=detail.locator('.flow-node:visible');const expectedNodes=await page.evaluate(index=>index===gstIndex?gstForms.length+1:data[index][4].length+1,i);assert.equal(await nodes.count(),expectedNodes);
+const nodes=detail.locator('[data-part="stage-flow"] .flow-node:visible');const expectedNodes=await page.evaluate(index=>index===gstIndex?gstForms.length+1:data[index][4].length+1,i);assert.equal(await nodes.count(),expectedNodes);
 assert.ok(await nodes.evaluateAll(ns=>ns.every(n=>getComputedStyle(n).textAlign==='center'&&n.scrollWidth<=n.clientWidth+1)));
 assert.ok(await detail.locator('.flow-arrow:visible').count()>0);assert.ok(await detail.evaluate(n=>n.scrollWidth<=n.clientWidth+1));
 assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
