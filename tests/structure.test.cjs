@@ -23,3 +23,5 @@ test('stable numbered groups and stage IDs',()=>{const ids=JSON.parse(html.match
 test('inline expansion contract',()=>{assert.ok(html.includes('<template id="detail-template">'));assert.ok(!html.includes('<dialog'));assert.ok(!html.includes('showModal('));assert.ok(html.includes('aria-expanded'));assert.ok(html.includes('group-toggle'));assert.ok(html.includes('wrap.append(detail)'));});
 
 test('continuous inline graph has global toggles and release marker',()=>{assert.ok(html.includes('revision 3'));assert.ok(html.includes('Expand all stages'));assert.ok(html.includes('Collapse all stages'));assert.ok(!html.includes('showModal('));});
+
+ test('task 1.1.1.2 is retained',()=>{const data=JSON.parse(html.match(/const data=(\[\[.*?\]\]);/s)[1]);assert.ok(data[0][4][1].includes('Verify trademark and business-name availability'));});
