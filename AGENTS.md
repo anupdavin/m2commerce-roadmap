@@ -39,3 +39,8 @@
 
 ## Independent AI R&D branch
 - AI.* references are independent and stable; keep AI pages and tests under their own namespace. The nine business groups and 24 business stages must remain unchanged by AI-only changes. No arrows or dependencies between AI R&D and registration, procurement, launch or compliance. AI data access is approved read-only; do not publish private datasets, weights or credentials. Keep AI stages planned until verified. Publish ai/index.html with the business roadmap; test both at 320, 390 and 1280px. Separate AI draw.io source lives at ai/roadmap.drawio.
+
+## 3.1.6 — Rambo product intelligence publishing hook
+- Agent profile: `.github/agents/rambo-product-scout.agent.md`. Every scheduled research run must read it, update `scout-data.js`, record an evidence-based run outcome, and commit on `main` using current SHA. Daily check public roadmap freshness and deployment; no fake completion or silent failure.
+- 3.1.6 is a supporting research group, not a new business stage or prerequisite; preserve the existing 24 stages and permanent task inventory. Stable SCOUT IDs identify findings separately. Keep the inline flowchart only; findings expand in place. Empty state is not completed research. The public site must show last recorded run, overdue status, counts, evidence, estimated margin and history. Publish only public, non-sensitive evidence; do not purchase/contact sellers.
+- The existing pre-commit hook and Pages CI must validate the scout schema and browser rendering; do not claim deployment until verified.

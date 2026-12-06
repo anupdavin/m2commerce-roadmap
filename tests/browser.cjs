@@ -22,7 +22,7 @@ assert.ok(await nodes.evaluateAll(ns=>ns.every(n=>getComputedStyle(n).textAlign=
 assert.ok(await detail.locator('.flow-arrow:visible').count()>0);assert.ok(await detail.evaluate(n=>n.scrollWidth<=n.clientWidth+1));
 assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
 await detail.scrollIntoViewIfNeeded();await page.screenshot({path:'test-results/'+width+'-stage-'+i+'.png'});
-if(i===5){assert.equal(await detail.locator('[data-part="steps"] a').getAttribute('href'),'https://services.gst.gov.in/services/searchhsnsac');}
+if(i===5){assert.equal(await detail.locator('[data-part="steps"] a').getAttribute('href'),'https://services.gst.gov.in/services/searchhsnsac');const scout=detail.locator('[data-part="scout-findings"]');assert.ok(await scout.isVisible());assert.ok((await scout.textContent()).includes('3.1.6 · Rambo'));assert.equal(await scout.locator('.scout-kpi div').count(),4);assert.ok(await scout.evaluate(n=>n.scrollWidth<=n.clientWidth+1));assert.ok(await hit.locator('.scout-meta').isVisible());}
 if(i===6){const forms=detail.locator('[data-part="gst-form-flow"] details');assert.equal(await forms.count(),12);await forms.first().locator('summary').click();assert.ok(await forms.first().getAttribute('open')!==null);}
 await hit.click();assert.equal(await detail.isVisible(),false);assert.equal(await hit.getAttribute('aria-expanded'),'false');
 }
