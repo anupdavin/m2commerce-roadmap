@@ -26,3 +26,7 @@
 - Browser tests at 320, 390 and 1280px must cover every stage, group toggle, keyboard, simultaneous expansion, no duplicate DOM IDs, no horizontal overflow, and GST nested fields. Existing pre-commit and Pages CI must run the updated tests.
 
 - Revision 3 visual contract: expanded details are continuous graph branches, not dialog-shaped panels. No repeated detail heading or nested panel border. Add a visible release marker and global expand/collapse controls. Verify actual deployed URL and run post-deployment browser smoke test, not just local file tests.
+
+## Revision 4 — task inventory gate
+- tests/task-refs.json is the permanent reference inventory. Every rendered stage must match it exactly, including hidden document and GST field references. Never remove or reassign IDs; additions require explicit inventory updates and review. Preserve old process steps when appending finer-grained actions.
+- HSN official references use 3.1.4.N and candidate chapters use 3.1.5.N. Unverified checklist items count toward outstanding requirements. All stages must have at least two actionable process steps.
