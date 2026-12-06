@@ -12,5 +12,5 @@
 1. Read this file before modifying the roadmap. Inspect the existing stage data and SVG hit indices.
 2. Run npm install, then npx playwright install chromium, then npm test. Run npm run preview for local review.
 3. Install the tracked local hook with npm run hooks:install. The pre-commit hook runs the same tests; CI is the mandatory independent gate even for API commits.
-4. Review mobile and desktop screenshots generated in test-results/. Test every stage, next/previous, keyboard open/close, REG-01 expansion, HSN link and absence of overflow.
+4. Review mobile and desktop screenshots generated in test-results/ for every stage (not only newly modified stages). Verify the live deployment and never mistake a successful commit for a successful release. Test every stage, next/previous, keyboard open/close, REG-01 expansion, HSN link and absence of overflow.
 5. Never publish if tests fail. Confirm GitHub Pages workflow success before reporting the new site as live.

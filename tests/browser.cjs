@@ -16,9 +16,17 @@ const fs=require('node:fs');
   for(let i=0;i<count;i++){
    await hits.nth(i).click();assert.ok(await dialog.isVisible());
    assert.ok(await dialog.locator('.flow-group').isVisible());
-   const expected=await hits.nth(i).getAttribute('aria-label');
+   const expected=await page.evaluate(index=>data[index][0],i);
    const title=await page.locator('#detail-title').innerText();
-   assert.ok(expected.includes(title)||title.includes(expected.split(' — ')[0]),expected+' / '+title);
+   assert.equal(title,expected);
+   const aria=await hits.nth(i).getAttribute('aria-label');
+   const normalize=s=>s.replace(/&/g,'and').replace(/\s+/g,' ').trim();
+   assert.equal(normalize(aria.split(' — ')[0]),normalize(title));
+   assert.equal(await dialog.locator('.flow-heading').innerText(),title);
+   assert.ok(await dialog.locator('#stage-flow').evaluate(n=>Boolean(n.compareDocumentPosition(document.querySelector('#requirements'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+   assert.equal(await dialog.locator('#steps .step, #steps .mini-arrow').count(),0);
+   const expectedNodes=await page.evaluate(index=>index===gstIndex?gstForms.length+1:data[index][4].length+1,i);
+   assert.equal(await dialog.locator('.flow-node:visible').count(),expectedNodes);
    assert.equal(await page.locator('#requirements').getAttribute('open'),null);
    const nodes=dialog.locator('.flow-node:visible');
    assert.ok(await nodes.count()>0);
@@ -26,9 +34,11 @@ const fs=require('node:fs');
    assert.ok(centered,'unaligned or overflowing nodes at '+width+' stage '+i);
    assert.ok(await dialog.locator('.flow-arrow:visible').count()>0);
    assert.ok(await dialog.evaluate(n=>n.scrollWidth<=n.clientWidth+1),'dialog overflow');
+   await dialog.evaluate(n=>n.scrollTop=0);
+   await page.screenshot({path:'test-results/'+width+'-stage-'+String(i).padStart(2,'0')+'.png'});
    if(i===5){assert.equal(await page.locator('#steps a').getAttribute('href'),'https://services.gst.gov.in/services/searchhsnsac');await page.locator('#hsn-extra > summary').click();assert.ok(await page.locator('#hsn-extra').getAttribute('open')!==null);}
    if(i===6){assert.equal(await page.locator('#gst-form-flow details').count(),12);await page.locator('#gst-form-flow details summary').first().click();assert.ok(await page.locator('#gst-form-flow details').first().getAttribute('open')!==null);}
-   if([4,5,6].includes(i))await page.screenshot({path:'test-results/'+width+'-stage-'+i+'.png'});
+
    await page.locator('.close').click();assert.equal(await dialog.isVisible(),false);
   }
   await hits.nth(5).focus();await page.keyboard.press('Enter');assert.ok(await dialog.isVisible());
