@@ -17,3 +17,5 @@ test('script syntax and stage mappings',()=>{
  assert.ok(html.includes('class="flow-group"'));
  assert.ok(html.includes('services.gst.gov.in/services/searchhsnsac'));
 });
+
+test('stable numbered groups and stage IDs',()=>{const ids=JSON.parse(html.match(/const stageIds=(\[.*?\]);/)[1]);const rendered=[...html.matchAll(/data-step-id="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(rendered,ids);assert.equal(new Set(ids).size,24);assert.equal((html.match(/data-group-id="/g)||[]).length,9);assert.ok(ids.every(id=>/^\d+\.\d+$/.test(id)));assert.ok(html.includes('stageIds[i]+".1."'));assert.ok(html.includes('stageIds[i]+".2."'));});
