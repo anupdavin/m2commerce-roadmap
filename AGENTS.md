@@ -30,3 +30,9 @@
 ## Revision 4 — task inventory gate
 - tests/task-refs.json is the permanent reference inventory. Every rendered stage must match it exactly, including hidden document and GST field references. Never remove or reassign IDs; additions require explicit inventory updates and review. Preserve old process steps when appending finer-grained actions.
 - HSN official references use 3.1.4.N and candidate chapters use 3.1.5.N. Unverified checklist items count toward outstanding requirements. All stages must have at least two actionable process steps.
+
+## Revision 5 — semantic and sequence gate
+- Task identity is independent of execution order. Preserve historical IDs, use executionOrder permutations to correct sequencing, and test the visible order. Never renumber a task to make its display order look consecutive.
+- Stage names must identify a business action or outcome, not merely a brand. Keep button titles, accessibility labels and detail data aligned. Show X.Y.1 process group and X.Y.2 document group explicitly.
+- Domestic and international sourcing remain independent branches. Research and administrative preparation may overlap. Import approval precedes commercial shipment; tax obligations begin when legally applicable, not at launch.
+- Opus and Neon independent review handoff: REVIEW.md; do not represent a pending external review as approved.
