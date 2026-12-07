@@ -113,6 +113,157 @@ window.M2_RESEARCH = {
       },
       "viabilityStatus": "Discovery only — insufficient commercial metrics",
       "complianceStatus": "Unverified"
+    },
+    {
+      "id": "IR-0003",
+      "name": "Crompton Ameo Chop'N'Peel",
+      "key": "ameo chop n peel|crompton",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0009",
+        "EV-0010"
+      ],
+      "openItems": [
+        "Observed MRP exceeds target retail; actual attainable retail and authorized wholesale price/MOQ unknown.",
+        "Two independent Indian demand metrics, competition count, compliance and full economics missing.",
+        "Verify functional novelty and exact launch date; no sample approval."
+      ],
+      "metrics": {
+        "launchDate": {
+          "value": "2026-10-23",
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0010"
+          ],
+          "method": "Manufacturer launch announcement"
+        },
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 2999,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0009"
+          ],
+          "method": "Exact branded product MRP, not realized selling price"
+        },
+        "supplierUnitPriceInr": null,
+        "supplierMoq": null,
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null
+      },
+      "viabilityStatus": "Screened signal only — outside target MRP; commercial viability unverified",
+      "complianceStatus": "Unverified"
+    },
+    {
+      "id": "IR-0004",
+      "name": "Crompton InstaNourish Pro",
+      "key": "instanourish pro|crompton",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0011",
+        "EV-0012"
+      ],
+      "openItems": [
+        "Observed MRP exceeds target retail; actual attainable retail and authorized wholesale price/MOQ unknown.",
+        "Two independent Indian demand metrics, competition count, compliance and full economics missing.",
+        "Verify functional novelty and exact launch date; no sample approval."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 2700,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0011"
+          ],
+          "method": "Exact branded product MRP, not realized selling price"
+        },
+        "supplierUnitPriceInr": null,
+        "supplierMoq": null,
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null
+      },
+      "viabilityStatus": "Screened signal only — outside target MRP; commercial viability unverified",
+      "complianceStatus": "Unverified"
+    },
+    {
+      "id": "IR-0005",
+      "name": "Pigeon Pulse Blender",
+      "key": "pulse blender|stove kraft",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0013",
+        "EV-0014"
+      ],
+      "openItems": [
+        "Observed MRP exceeds target retail; actual attainable retail and authorized wholesale price/MOQ unknown.",
+        "Two independent Indian demand metrics, competition count, compliance and full economics missing.",
+        "Verify functional novelty and exact launch date; no sample approval."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 5995,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0013"
+          ],
+          "method": "Exact branded product MRP, not realized selling price"
+        },
+        "supplierUnitPriceInr": null,
+        "supplierMoq": null,
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null
+      },
+      "viabilityStatus": "Screened signal only — outside target MRP; commercial viability unverified",
+      "complianceStatus": "Unverified"
     }
   ],
   "rejections": [],
@@ -174,6 +325,48 @@ window.M2_RESEARCH = {
       "tier": "Verified",
       "claim": "Price tracker reports 437 Flipkart listings during 9–18 Oct 2026; 334 had lower minimum sale price than the preceding 30-day typical price, 64 unchanged, 39 higher. Source says readings paused as of 4 Dec. Not sales volumes.",
       "method": "Source-reported listing counts, rechecked at publication on 7 Dec 2026; timestamp denotes original scan."
+    },
+    {
+      "id": "EV-0009",
+      "url": "https://www.crompton.co.in/products/crompton-ameo-chopnpeel",
+      "checkedAt": "2026-12-07T10:15:00+05:30",
+      "tier": "Verified",
+      "claim": "Manufacturer listed MRP ₹2999; not transaction price or wholesale quote."
+    },
+    {
+      "id": "EV-0010",
+      "url": "https://nsearchives.nseindia.com/corporate/Crompton123_23102026194701_SEIntimation23102026.pdf#page=2",
+      "checkedAt": "2026-12-07T10:15:00+05:30",
+      "tier": "Verified",
+      "claim": "Launch announced 23 Oct 2026; 300W, 800ml, product weight 0.9kg; MRP ₹2999."
+    },
+    {
+      "id": "EV-0011",
+      "url": "https://www.crompton.co.in/products/crompton-instanourish-pro-1-2l-multi-purpose-electric-kettle-with-steamer?variant=66994597921072",
+      "checkedAt": "2026-12-07T10:15:00+05:30",
+      "tier": "Verified",
+      "claim": "Manufacturer listed MRP ₹2700; not transaction price or wholesale quote."
+    },
+    {
+      "id": "EV-0012",
+      "url": "https://nsearchives.nseindia.com/corporate/Crompton123_12102026180334_SEIntimation12102026.pdf#page=2",
+      "checkedAt": "2026-12-07T10:15:00+05:30",
+      "tier": "Verified",
+      "claim": "October 7 announcement, 1.2L, MRP ₹2700; earlier listing date conflicts with novelty."
+    },
+    {
+      "id": "EV-0013",
+      "url": "https://stovekraft.com/index.php/pigeon/category/food-preparation/portable-blender/pulse-blender",
+      "checkedAt": "2026-12-07T10:15:00+05:30",
+      "tier": "Verified",
+      "claim": "Manufacturer listed MRP ₹5995; not transaction price or wholesale quote."
+    },
+    {
+      "id": "EV-0014",
+      "url": "https://nsearchives.nseindia.com/corporate/STOVEKRAFT_04112026200931_InvestorPresentation05Nov2026.pdf#page=21",
+      "checkedAt": "2026-12-07T10:15:00+05:30",
+      "tier": "Verified",
+      "claim": "500ml cordless blender, MRP ₹5995; November investor presentation lists new launches, exact launch date and novelty unverified."
     }
   ],
   "marketIntelligence": [
@@ -201,6 +394,14 @@ window.M2_RESEARCH = {
   },
   "costHistory": [],
   "reports": [
+    {
+      "checkedAt": "2026-12-07T10:15:00+05:30",
+      "modes": [
+        "Hourly signal scan"
+      ],
+      "qualifiedCount": 0,
+      "summary": "Three manufacturer-linked screening signals; 3 new records; all observed MRPs exceed target band, no demand or margin qualification. Discovery throughput override applied."
+    },
     {
       "checkedAt": "2026-12-07T09:02:00+05:30",
       "modes": [
