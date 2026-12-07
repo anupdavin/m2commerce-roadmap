@@ -517,9 +517,9 @@ window.M2_RESEARCH = {
       "priceMinInr": 399,
       "priceMaxInr": 1499,
       "noveltyMonths": 6,
-      "maxPilotUnits": 99
+      "maxPilotUnits": 100
     },
-    "decision": "Only verified or defensibly estimated commercial metrics; no assumed inputs for qualification. Downside must be non-negative. No sample authorization. Pilot selection must satisfy aggregate cash <= INR 100000 and aggregate inventory <= 99; each SKU proposed quantity must cover supplier MOQ."
+    "decision": "Only verified or defensibly estimated commercial metrics; no assumed inputs for qualification. Downside must be non-negative. No sample authorization. Pilot selection must satisfy aggregate cash <= INR 100000 and aggregate inventory <= 100; each SKU proposed quantity must cover supplier MOQ."
   },
   "pilotPlan": {
     "status": "Not selected",
