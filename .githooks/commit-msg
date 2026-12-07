@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+
+proof=$(git rev-parse --path-format=absolute --git-path pre-commit-proof)
+tree=$(git write-tree)
+if [ ! -f "$proof" ] || [ "$(cat "$proof")" != "$tree" ]; then
+  echo "Current staged files have no passing pre-commit verification." >&2
+  exit 1
+fi
+log=$(git rev-parse --show-toplevel)/test-results/pre-commit/test.log
+log_hash=$(git hash-object "$log")
+rm "$proof"
+
+# Replace old verification trailers when amending or reusing a message.
+git -c trailer.Test-result.ifexists=replace \
+    -c trailer.Verification-log.ifexists=replace \
+    -c trailer.Verified-tree.ifexists=replace \
+    interpret-trailers --in-place \
+    --trailer 'Test-result: npm test passed on staged files (structure and Chromium at 320, 390 and 1280px)' \
+    --trailer "Verification-log: $log_hash" \
+    --trailer "Verified-tree: $tree" "$1"
