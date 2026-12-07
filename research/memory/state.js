@@ -1243,6 +1243,7 @@ window.M2_RESEARCH = {
   ],
   "suppliers": [],
   "learnings": [
+    "Scheduled product discovery handoff (verified 2026-12-07): M2Commerce Independent Research Agent is the active task, running hourly at :30 Singapore time (:00 IST). The first run at or after 06:00 IST handles the daily deep dive and, on Mondays, the weekly feasibility review. Rambo — M2Commerce Product Scout is paused. For M2Commerce requests to find weird products to sell, use this independent workstream: China-first sourcing and India as the sales market, with Tamil Nadu first for pilot testing. Seek three fresh, live-source-backed candidates; require two independent dated Indian demand signals, including one purchase or marketplace purchase-intent signal, before commercial qualification. Apply the existing INR 100,000 and 100-unit aggregate pilot caps and INR 100 / 25% minimum contribution gates. Singapore listings and SGD test prices from the prior brainstorm are overseas discovery context only; they cannot establish Indian demand or attainable Indian retail prices. No candidate from that brainstorm was qualified in this handoff.",
     "Legacy scout findings are historical, not verified independent leads. Recheck original sources before scoring.",
     "Do not confuse social engagement or unavailable marketplace results with purchase demand or market absence.",
     "Look for functional gaps, but verify adjacent Indian listings before claiming absence. A funded campaign does not establish Indian demand or available wholesale pricing.",
