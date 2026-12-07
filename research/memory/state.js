@@ -53,7 +53,8 @@ window.M2_RESEARCH = {
         "contributionInr": null,
         "marginPct": null,
         "downsideContributionInr": null,
-        "testCapitalInr": null
+        "testCapitalInr": null,
+        "pilotUnits": null
       },
       "viabilityStatus": "Discovery only — insufficient commercial metrics",
       "complianceStatus": "Unverified"
@@ -109,7 +110,8 @@ window.M2_RESEARCH = {
         "contributionInr": null,
         "marginPct": null,
         "downsideContributionInr": null,
-        "testCapitalInr": null
+        "testCapitalInr": null,
+        "pilotUnits": null
       },
       "viabilityStatus": "Discovery only — insufficient commercial metrics",
       "complianceStatus": "Unverified"
@@ -164,7 +166,8 @@ window.M2_RESEARCH = {
         "contributionInr": null,
         "marginPct": null,
         "downsideContributionInr": null,
-        "testCapitalInr": null
+        "testCapitalInr": null,
+        "pilotUnits": null
       },
       "viabilityStatus": "Screened signal only — outside target MRP; commercial viability unverified",
       "complianceStatus": "Unverified"
@@ -212,7 +215,8 @@ window.M2_RESEARCH = {
         "contributionInr": null,
         "marginPct": null,
         "downsideContributionInr": null,
-        "testCapitalInr": null
+        "testCapitalInr": null,
+        "pilotUnits": null
       },
       "viabilityStatus": "Screened signal only — outside target MRP; commercial viability unverified",
       "complianceStatus": "Unverified"
@@ -260,7 +264,8 @@ window.M2_RESEARCH = {
         "contributionInr": null,
         "marginPct": null,
         "downsideContributionInr": null,
-        "testCapitalInr": null
+        "testCapitalInr": null,
+        "pilotUnits": null
       },
       "viabilityStatus": "Screened signal only — outside target MRP; commercial viability unverified",
       "complianceStatus": "Unverified"
@@ -481,7 +486,7 @@ window.M2_RESEARCH = {
     }
   ],
   "metricsPolicy": {
-    "version": 1,
+    "version": 2,
     "required": [
       "launchDate",
       "indiaDemandPrimary",
@@ -502,16 +507,22 @@ window.M2_RESEARCH = {
       "contributionInr",
       "marginPct",
       "downsideContributionInr",
-      "testCapitalInr"
+      "testCapitalInr",
+      "pilotUnits"
     ],
     "thresholds": {
       "minContributionInr": 100,
       "minMarginPct": 25,
-      "maxTestCapitalInr": 15000,
+      "maxTestCapitalInr": 100000,
       "priceMinInr": 399,
       "priceMaxInr": 1499,
-      "noveltyMonths": 6
+      "noveltyMonths": 6,
+      "maxPilotUnits": 99
     },
-    "decision": "Only verified or defensibly estimated commercial metrics; no assumed inputs for qualification. Downside must be non-negative. No sample authorization."
+    "decision": "Only verified or defensibly estimated commercial metrics; no assumed inputs for qualification. Downside must be non-negative. No sample authorization. Pilot selection must satisfy aggregate cash <= INR 100000 and aggregate inventory <= 99; each SKU proposed quantity must cover supplier MOQ."
+  },
+  "pilotPlan": {
+    "status": "Not selected",
+    "allocations": []
   }
 };
