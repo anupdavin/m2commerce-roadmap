@@ -10,3 +10,16 @@ Edit the `stages` array in `index.html`; keep task IDs stable for existing saved
 
 ## Verification
 Official platform links are included in the roadmap. Account-specific fees, product approvals, local pickup serviceability, state GST jurisdiction and actual tax filing periods must be confirmed before launch. Dates are conditional examples. Product compliance checks apply before procurement; optional channels and import branches are not prerequisites to domestic launch.
+
+## Commit verification
+
+After installing the dependencies, run `npx playwright install chromium` and
+`npm run hooks:install` once per clone. Each commit tests the staged snapshot.
+A failed check blocks the commit. The hooks save the test log and screenshots
+under `test-results/pre-commit/` and add the verification result and tested
+Git tree to the commit message. GitHub Pages CI reruns the suite and uploads
+the screenshots for remote review.
+
+The business goal is defined in `roadmapGoal` in `index.html`. Set a field's
+display text in `value` and set `ownerConfirmed` to `true` only after owner
+confirmation. The outcome can display a draft while confirmation is pending.

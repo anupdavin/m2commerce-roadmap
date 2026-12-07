@@ -2,11 +2,55 @@ const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const {pathToFileURL}=require('node:url');
 const path=require('node:path');const fs=require('node:fs');
+const goalLabels = [
+  'Outcome statement', 'Launch definition', 'Target date', 'Budget cap',
+  'Hard gates before spending on stock'
+];
+const unsetGoal = 'Not set. Owner to define.';
+
+async function verifyGoal(page, width) {
+  const goal = page.getByRole('region', {name: 'Business goal'});
+  assert.ok(await goal.isVisible());
+  assert.ok(await goal.evaluate(node =>
+    Boolean(node.compareDocumentPosition(document.querySelector('.grouped-roadmap')) &
+      Node.DOCUMENT_POSITION_FOLLOWING)));
+  assert.deepEqual(await goal.locator('dt').allTextContents(), goalLabels);
+  const values = goal.locator('dd');
+  assert.deepEqual((await values.allTextContents()).slice(1), Array(4).fill(unsetGoal));
+  assert.equal(await goal.locator('.goal-status').textContent(), 'Draft, awaiting owner confirmation');
+  assert.match(await values.first().textContent(), /sole proprietorship in India.*domestic trading and imports from China/);
+  assert.doesNotMatch((await goal.textContent()).replaceAll('M2Commerce', ''), /\p{N}/u);
+  assert.ok(await goal.evaluate(node => node.scrollWidth <= node.clientWidth));
+  await goal.screenshot({path: `test-results/${width}-goal.png`});
+
+  if (width !== 390) return;
+  const example = ['Sell 10 units', 'Complete 10 paid orders', '2030-03-15', 'INR 50,000', 'Approve a 25-unit pilot'];
+  for (const ownerConfirmed of [false, 'true', true]) {
+    await page.evaluate(({example, ownerConfirmed}) => {
+      const goal = Object.fromEntries(Object.keys(roadmapGoal).map((key, i) =>
+        [key, {value: example[i], ownerConfirmed}]));
+      renderRoadmapGoal(goal);
+    }, {example, ownerConfirmed});
+    assert.deepEqual(await values.allTextContents(),
+      ownerConfirmed === true ? example : Array(5).fill(unsetGoal));
+    assert.equal(await goal.locator('.goal-status').count(), 0);
+  }
+  await page.evaluate(() => {
+    renderRoadmapGoal({
+      outcome: {value: '   ', ownerConfirmed: true},
+      targetDate: {value: null, ownerConfirmed: true}
+    });
+  });
+  assert.deepEqual(await values.allTextContents(), Array(5).fill(unsetGoal));
+  await page.evaluate(() => renderRoadmapGoal(roadmapGoal));
+}
+
 (async()=>{const browser=await chromium.launch({headless:true});try{
 fs.mkdirSync('test-results',{recursive:true});
 for(const width of [320,390,1280]){
 const page=await browser.newPage({viewport:{width,height:900}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 await page.goto(pathToFileURL(path.resolve('index.html')).href);
+await verifyGoal(page, width);
 const hits=page.locator('.hit');assert.equal(await hits.count(),24);assert.equal(await page.locator('dialog').count(),0);
 for(let i=0;i<24;i++){
 const hit=hits.nth(i), id=await hit.getAttribute('aria-controls'), detail=page.locator('[id="'+id+'"]');
@@ -30,4 +74,5 @@ await hits.nth(0).focus();await page.keyboard.press('Enter');await hits.nth(1).c
 const group=page.locator('.group-toggle').first();await group.click();assert.equal(await page.locator('.inline-detail:visible').count(),0);await group.click();assert.equal(await page.locator('.inline-detail:visible').count(),2);
 assert.equal(await page.locator('.group-toggle').count(),9);await page.getByRole('button',{name:'＋ Expand all stages',exact:true}).click();assert.equal(await page.locator('.inline-detail:visible').count(),24);await page.getByRole('button',{name:'− Collapse all stages',exact:true}).click();assert.equal(await page.locator('.inline-detail:visible').count(),0);assert.ok(await page.evaluate(()=>{const ids=[...document.querySelectorAll('[id]')].map(n=>n.id);return ids.length===new Set(ids).size;}));assert.deepEqual(errors,[]);await page.close();
 }
+console.log('G-01 business goal passed at 320, 390 and 1280px, including owner confirmation and empty states.');
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
