@@ -791,5 +791,22 @@ window.M2_RESEARCH = {
   "pilotPlan": {
     "status": "Not selected",
     "allocations": []
+  },
+  "sourcingPolicy": {
+    "version": 1,
+    "mode": "China-first",
+    "supplierCountry": "CN",
+    "domesticSupplierResearch": false,
+    "indiaMarketBenchmarking": true,
+    "discoveryTargetPerRun": 3,
+    "channels": [
+      "1688",
+      "Alibaba",
+      "AliExpress",
+      "Made-in-China",
+      "Global Sources"
+    ],
+    "qualification": "Exact China source listing and verified evidence of supplier location/origin; all existing metrics and pilot gates remain mandatory.",
+    "historicalRecords": "Retain prior domestic evidence; not eligible as new China discoveries without material China sourcing evidence."
   }
 };
