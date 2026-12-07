@@ -158,9 +158,35 @@ window.M2_RESEARCH = {
       "checkedAt": "2026-12-07T08:53:36+05:30",
       "tier": "Verified",
       "claim": "Indian alternative Syuo Cha glass stackable tea set listed at ₹800; MOQ conflicts (1 vs 50 on same page), stated tax unverified, different product and breakage risk."
+    },
+    {
+      "id": "EV-0007",
+      "url": "https://www.wonderchef.com/collections/new-arrivals",
+      "checkedAt": "2026-12-07T09:02:00+05:30",
+      "tier": "Verified",
+      "claim": "New-arrivals page shows listings marked new launch with no displayed reviews. Listing labels are not launch dates or purchase counts.",
+      "method": "Prior scan observation rechecked at publication on 7 Dec 2026; timestamp denotes original scan."
+    },
+    {
+      "id": "EV-0008",
+      "url": "https://rewalto.com/sales/big-billion-days-2026/stationery-office-machinery",
+      "checkedAt": "2026-12-07T09:02:00+05:30",
+      "tier": "Verified",
+      "claim": "Price tracker reports 437 Flipkart listings during 9–18 Oct 2026; 334 had lower minimum sale price than the preceding 30-day typical price, 64 unchanged, 39 higher. Source says readings paused as of 4 Dec. Not sales volumes.",
+      "method": "Source-reported listing counts, rechecked at publication on 7 Dec 2026; timestamp denotes original scan."
     }
   ],
-  "marketIntelligence": [],
+  "marketIntelligence": [
+    {
+      "checkedAt": "2026-12-07T09:02:00+05:30",
+      "evidenceIds": [
+        "EV-0007",
+        "EV-0008"
+      ],
+      "summary": "New-arrival labels and historical prices are useful screening inputs but do not establish demand, innovation dates, or wholesale viability.",
+      "scope": "Indian kitchen retail and Flipkart stationery/office machinery price tracking"
+    }
+  ],
   "suppliers": [],
   "learnings": [
     "Legacy scout findings are historical, not verified independent leads. Recheck original sources before scoring.",
@@ -175,6 +201,14 @@ window.M2_RESEARCH = {
   },
   "costHistory": [],
   "reports": [
+    {
+      "checkedAt": "2026-12-07T09:02:00+05:30",
+      "modes": [
+        "Hourly signal scan"
+      ],
+      "qualifiedCount": 0,
+      "summary": "User-authorized publication of prior 09:02 IST scan. Indian retail signals and October price tracking only; no new viable leads or scores. Two market sources reopened successfully at publication; RivalMoose listing counts could not be reverified and remain unverified. No product qualification or checkpoint changes."
+    },
     {
       "checkedAt": "2026-12-07T08:53:36+05:30",
       "modes": [
