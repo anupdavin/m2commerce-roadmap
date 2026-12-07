@@ -2,22 +2,128 @@ window.M2_RESEARCH = {
   "schemaVersion": 1,
   "agent": "M2Commerce Independent Research Agent",
   "cadence": "Hourly · daily / weekly after 06:00 IST",
-  "products": [],
+  "products": [
+    {
+      "id": "IR-0001",
+      "name": "Grim Workshop Eating Card",
+      "key": "eating card|grim workshop",
+      "class": "Emerging discovery",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0001",
+        "EV-0002",
+        "EV-0003"
+      ],
+      "openItems": [
+        "Verify Indian purchase intent and exact competing metal designs, not just PLA alternative.",
+        "Identify authorized supplier or independently designed alternative; verify intellectual-property rights and landed quote.",
+        "Verify food-contact materials, applicable BIS/QCO and labeling, safe carry; test durability and cleaning.",
+        "Validate attainable retail price and ₹100/25% contribution after costs."
+      ],
+      "gap": "Reusable metal cutlery in wallet format, with shaped spoon rather than flat disposable kit; Indian gap is a hypothesis, not established.",
+      "disproof": "Comparable Indian metal card at lower price or no willingness to pay.",
+      "customerHypothesis": "Adult commuters and travelers; Chennai/Tamil Nadu pilot; Tamil/English creative; demographic split unverified.",
+      "creativeHook": "Forgot cutlery at lunch? Wallet-to-meal demo.",
+      "confidence": "Low commercial confidence; campaign evidence only."
+    },
+    {
+      "id": "IR-0002",
+      "name": "BrewziGO GCXMO stackable tea and coffee kit",
+      "key": "gcxmo stackable tea coffee kit|brewzigo",
+      "class": "Emerging discovery",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0004",
+        "EV-0005",
+        "EV-0006"
+      ],
+      "openItems": [
+        "Verify final campaign status and authorized wholesale source/MOQ; no exact landed quote.",
+        "Verify India-specific demand for tea plus pour-over coffee; compare exact designs and pricing.",
+        "Resolve final food-contact resin/metal grade, packed weight, leak/heat safety and applicable labeling/compliance.",
+        "Indian glass comparable is not equivalent and may break; assess a non-glass independently designed or licensed option.",
+        "Validate selling price and ₹100/25% contribution, including RTO/CAC."
+      ],
+      "gap": "Manual tea and coffee modes share one compact packing system; existing India tea kits show adjacent competition.",
+      "disproof": "Tea-only alternatives satisfy demand or full kit cannot meet price/margin and safety gates.",
+      "customerHypothesis": "Adult travel and coffee/tea enthusiasts; Tamil Nadu urban pilot; Tamil/English; purchase demographics unverified.",
+      "creativeHook": "Two brewing rituals, one packed kit; demonstrate on stable surface.",
+      "confidence": "Low commercial confidence; campaign evidence only."
+    }
+  ],
   "rejections": [],
-  "evidence": [],
+  "evidence": [
+    {
+      "id": "EV-0001",
+      "url": "https://www.kicktraq.com/projects/grimworkshop/grim-eating-card/",
+      "checkedAt": "2026-12-07T08:53:36+05:30",
+      "tier": "Verified",
+      "claim": "Historical campaign tracker snapshot: 731 backers and US$32,809 pledged against US$2,500 goal; Sep 29–Oct 29 2026 campaign period. Not final sales or current pledge count."
+    },
+    {
+      "id": "EV-0002",
+      "url": "https://grim-eating-card.backerkit.com/faq",
+      "checkedAt": "2026-12-07T08:53:36+05:30",
+      "tier": "Verified",
+      "claim": "Creator FAQ dated Sep 4 2026 describes credit-card footprint, curved stainless-steel spoon and fork; material and 0.8 oz weight are manufacturer claims, not independent tests."
+    },
+    {
+      "id": "EV-0003",
+      "url": "https://www.duedoor.com/3d-printing-solution/products/utensil-card-kit/",
+      "checkedAt": "2026-12-07T08:53:36+05:30",
+      "tier": "Verified",
+      "claim": "Indian seller lists a PLA utensil card at ₹499. Similar form factor, not identical steel design. Listing is not evidence of sales."
+    },
+    {
+      "id": "EV-0004",
+      "url": "https://www.backerkit.com/projects/brewzigo/brewzigotake-your-tea-and-coffee-ritual-anywhere",
+      "checkedAt": "2026-12-07T08:53:36+05:30",
+      "tier": "Verified",
+      "claim": "Historical tracker snapshot reports US$17,853 on US$10,000 goal and 32 backers. Not final funding or unit sales."
+    },
+    {
+      "id": "EV-0005",
+      "url": "https://backerrock.com/blogs/news/brewzigo-gcxmo-travel-tea-coffee-kit-guide",
+      "checkedAt": "2026-12-07T08:53:36+05:30",
+      "tier": "Verified",
+      "claim": "Oct 19 2026 guide describes stackable manual tea and pour-over coffee set; no integrated heating, material and complete packed-weight uncertainties. Editorial interpretation, not product testing."
+    },
+    {
+      "id": "EV-0006",
+      "url": "https://www.tradeindia.com/products/portable-glass-tea-infuser-bottle-with-bamboo-filter-stackable-travel-tea-brewing-set-with-dual-glass-cups-s-yuo-cha-steep-share-set-10006457.html",
+      "checkedAt": "2026-12-07T08:53:36+05:30",
+      "tier": "Verified",
+      "claim": "Indian alternative Syuo Cha glass stackable tea set listed at ₹800; MOQ conflicts (1 vs 50 on same page), stated tax unverified, different product and breakage risk."
+    }
+  ],
   "marketIntelligence": [],
   "suppliers": [],
   "learnings": [
     "Legacy scout findings are historical, not verified independent leads. Recheck original sources before scoring.",
-    "Do not confuse social engagement or unavailable marketplace results with purchase demand or market absence."
+    "Do not confuse social engagement or unavailable marketplace results with purchase demand or market absence.",
+    "Look for functional gaps, but verify adjacent Indian listings before claiming absence. A funded campaign does not establish Indian demand or available wholesale pricing."
   ],
   "checkpoints": {
-    "bootstrapCompleted": false,
-    "lastDailyIST": null,
-    "lastWeeklyIST": null
+    "bootstrapCompleted": true,
+    "lastDailyIST": "2026-12-07",
+    "lastWeeklyIST": "2026-12-07"
   },
   "costHistory": [],
-  "reports": [],
+  "reports": [
+    {
+      "checkedAt": "2026-12-07T08:53:36+05:30",
+      "modes": [
+        "Bootstrap",
+        "Hourly signal scan",
+        "Daily shortlist",
+        "Weekly eligibility check"
+      ],
+      "qualifiedCount": 0,
+      "summary": "Targeted first scan: two identifiable emerging leads with live-linked campaign and Indian comparison evidence; zero hard-gate passes, no scores, no eligible weekly cost model. Broader marketplace/trend sources and exact supplier quotations remain unverified."
+    }
+  ],
   "legacyIndex": [
     {
       "id": "SCOUT-0001",
