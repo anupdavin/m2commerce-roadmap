@@ -15,3 +15,7 @@ Stable IDs retained; executionOrder separates display sequence from identity. In
 
 ## Sign-off
 Opus: pending. Neon: pending. CI and deployment: see GitHub Actions. No reviewer sign-off implied.
+
+## Review 01 (7 December 2026)
+
+Claude reviewed commit ce14d9e at the owner's request. Findings, severity, proposed fixes and the owner questions are in `reviews/2026-12-07-roadmap-review.md`. Prompts for the developer agent are in `prompts/`. This is a source and data review only; no browser tests were run and no legal or platform rule was validated. It does not replace the Opus and Neon reviews above, which are still pending.
