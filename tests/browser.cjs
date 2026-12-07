@@ -16,10 +16,15 @@ async function verifyGoal(page, width) {
       Node.DOCUMENT_POSITION_FOLLOWING)));
   assert.deepEqual(await goal.locator('dt').allTextContents(), goalLabels);
   const values = goal.locator('dd');
-  assert.deepEqual((await values.allTextContents()).slice(1), Array(4).fill(unsetGoal));
+  assert.deepEqual((await values.allTextContents()).slice(1), [
+    'Reach the revenue target (amount to be defined).',
+    'ASAP',
+    '₹1,00,000 (INR 1 lakh)',
+    'Use real data to produce realistic statistics and assess the likelihood of success before spending on stock.',
+  ]);
   assert.equal(await goal.locator('.goal-status').textContent(), 'Draft, awaiting owner confirmation');
   assert.match(await values.first().textContent(), /sole proprietorship in India.*domestic trading and imports from China/);
-  assert.doesNotMatch((await goal.textContent()).replaceAll('M2Commerce', ''), /\p{N}/u);
+  assert.doesNotMatch((await values.first().textContent()).replaceAll('M2Commerce', ''), /\p{N}/u);
   assert.ok(await goal.evaluate(node => node.scrollWidth <= node.clientWidth));
   await goal.screenshot({path: `test-results/${width}-goal.png`});
 
