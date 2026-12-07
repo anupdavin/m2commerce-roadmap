@@ -451,9 +451,231 @@ window.M2_RESEARCH = {
       },
       "viabilityStatus": "Fresh listing signal only; novelty and commercial viability unverified",
       "complianceStatus": "Unverified"
+    },
+    {
+      "id": "IR-0009",
+      "name": "ZMaker flower-design rolling-ball lick bowl",
+      "key": "flower rolling ball lick bowl 1601765780378|zmaker",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0027",
+        "EV-0028",
+        "EV-0029",
+        "EV-0030",
+        "EV-0026"
+      ],
+      "openItems": [
+        "Verify actual launch date, China manufacturing origin and licensing, two independent dated India purchase/proxy metrics and scoped seller count.",
+        "Verify supplier stock, price tier, packed weight, India shipping, material safety and compliance; calculate full landed cost and contribution."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 699,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0028"
+          ],
+          "method": "Adjacent Indian rolling-ball design; not achieved price"
+        },
+        "supplierUnitPriceInr": {
+          "value": 329.83,
+          "tier": "Estimated",
+          "evidenceIds": [
+            "EV-0027",
+            "EV-0026"
+          ],
+          "method": "Upper end of listed USD 3.55 x 92.9088 rounded; actual quantity tier, freight and payment spread unknown"
+        },
+        "supplierMoq": {
+          "value": 5,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0027"
+          ],
+          "method": "Published listing MOQ"
+        },
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Low MOQ; recent comparator manufacture signal only; novelty and viability not established",
+      "complianceStatus": "Unverified",
+      "supplierCountry": "CN",
+      "supplierCountryEvidenceIds": [
+        "EV-0027"
+      ],
+      "supplierUrl": "https://www.alibaba.com/pla/ZMaker-2026-Dog-Licking-Bowl-with_1601765780378.html?biz=pla&mark=google_shopping&pcy=gb_en&product_id=1601765780378&searchText=pet+bowls+feeders"
+    },
+    {
+      "id": "IR-0010",
+      "name": "Shantou Today two-tier foldable plastic rack",
+      "key": "foldable two tier rack 1600707106242|shantou today",
+      "class": "Reject",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0031",
+        "EV-0032",
+        "EV-0033",
+        "EV-0026"
+      ],
+      "openItems": [
+        "Reconsider only with demonstrated material functional innovation and substantially lower China sourcing cost or evidence-backed higher attainable retail."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 433,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0033"
+          ],
+          "method": "Adjacent metal rack, not identical SKU"
+        },
+        "supplierUnitPriceInr": {
+          "value": 548.16,
+          "tier": "Estimated",
+          "evidenceIds": [
+            "EV-0031",
+            "EV-0026"
+          ],
+          "method": "USD 5.90 x 92.9088, rounded, pre freight and duties"
+        },
+        "supplierMoq": {
+          "value": 2,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0031"
+          ],
+          "method": "Listed MOQ"
+        },
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Screen out: converted supplier price exceeds observed adjacent retail benchmarks; competing function documented in 2025; no differentiated premium established.",
+      "complianceStatus": "Unverified",
+      "supplierCountry": "CN",
+      "supplierCountryEvidenceIds": [
+        "EV-0031"
+      ],
+      "supplierUrl": "https://www.alibaba.com/pla/2026-New-Product-Ideas-Foldable-Plastic_1600707106242.html?biz=pla&mark=google_shopping&pcy=ca_en&product_id=1600707106242&searchText=storage+boxes+bins"
+    },
+    {
+      "id": "IR-0011",
+      "name": "Uwin waterproof inflatable outdoor dog bed",
+      "key": "waterproof inflatable outdoor dog bed|uwin",
+      "class": "Reject",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0034",
+        "EV-0035",
+        "EV-0036"
+      ],
+      "openItems": [
+        "Reconsider only with exact China supplier offering <=100 units and supportable in-band retail or documented exception; price quote and cost model required."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 2118,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0036"
+          ],
+          "method": "Adjacent Indian medium-size inflatable dog bed"
+        },
+        "supplierUnitPriceInr": null,
+        "supplierMoq": {
+          "value": 500,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0034"
+          ],
+          "method": "Standard manufacturer published MOQ per design"
+        },
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Published standard MOQ 500 exceeds total 100-unit pilot limit; supplier price unknown, adjacent retail above target.",
+      "complianceStatus": "Unverified",
+      "supplierCountry": "CN",
+      "supplierCountryEvidenceIds": [
+        "EV-0034"
+      ],
+      "supplierUrl": "https://uwinmats.com/product/waterproof-inflatable-outdoor-dog-bed/"
     }
   ],
-  "rejections": [],
+  "rejections": [
+    {
+      "key": "foldable two tier rack 1600707106242|shantou today",
+      "reason": "Screen out: converted supplier price exceeds observed adjacent retail benchmarks; competing function documented in 2025; no differentiated premium established.",
+      "evidenceIds": [
+        "EV-0031",
+        "EV-0032",
+        "EV-0033",
+        "EV-0026"
+      ],
+      "reconsiderationTrigger": "Reconsider only with demonstrated material functional innovation and substantially lower China sourcing cost or evidence-backed higher attainable retail."
+    },
+    {
+      "key": "waterproof inflatable outdoor dog bed|uwin",
+      "reason": "Published standard MOQ 500 exceeds total 100-unit pilot limit; supplier price unknown, adjacent retail above target.",
+      "evidenceIds": [
+        "EV-0034",
+        "EV-0035",
+        "EV-0036"
+      ],
+      "reconsiderationTrigger": "Reconsider only with exact China supplier offering <=100 units and supportable in-band retail or documented exception; price quote and cost model required."
+    }
+  ],
   "evidence": [
     {
       "id": "EV-0001",
@@ -631,6 +853,83 @@ window.M2_RESEARCH = {
       "checkedAt": "2026-12-07T10:30:40+05:30",
       "tier": "Verified",
       "claim": "Named manufacturer's general wholesale bowls/colanders page, bulk supply offered; no exact SKU quote, MOQ or freight."
+    },
+    {
+      "id": "EV-0026",
+      "url": "https://www.mataf.net/en/currency/converter-USD-INR",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "7 Dec 2026 source reports USD/INR 92.9088; indicative conversion, not customs or actual remittance rate."
+    },
+    {
+      "id": "EV-0027",
+      "url": "https://www.alibaba.com/pla/ZMaker-2026-Dog-Licking-Bowl-with_1601765780378.html?biz=pla&mark=google_shopping&pcy=gb_en&product_id=1601765780378&searchText=pet+bowls+feeders",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Exact flower-design silicone rolling-ball dog lick bowl: USD 2.99–3.55; MOQ 5; ZMaker Industry Co., Ltd., CN supplier label. 2026 marketing title not proof of launch; shipment terms and origin not independently audited."
+    },
+    {
+      "id": "EV-0028",
+      "url": "https://www.tiltingheads.com/products/treatsphere-bowl-interactive-slow-licking-bowl-tilting-heads",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Adjacent rolling-ball bowl lists INR 699, 4.9/5 with 79 displayed ratings, declared manufacture August 2026; MRP INR 999. This is cumulative site-reported feedback, not dated sales or review growth."
+    },
+    {
+      "id": "EV-0029",
+      "url": "https://www.twoandahalftails.com/products/merry-go-lick-bowl?variant=59882603184453",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Adjacent silicone spinning-ball bowl lists INR 509, new-arrival label, no reviews; retailer reports 268g product weight, not Chinese packed weight."
+    },
+    {
+      "id": "EV-0030",
+      "url": "https://1.www.flipkart.com/qpets-blue-200-ml-dog-lick-bowl-rolling-ball-polypropylene-pet/p/itm16e1f68d75225?ov_redirect=true",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Comparable polypropylene rolling-ball feeder INR 559, named seller Deals Mall; not identical material or SKU."
+    },
+    {
+      "id": "EV-0031",
+      "url": "https://www.alibaba.com/pla/2026-New-Product-Ideas-Foldable-Plastic_1600707106242.html?biz=pla&mark=google_shopping&pcy=ca_en&product_id=1600707106242&searchText=storage+boxes+bins",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Shantou Today Trading Co., Ltd., CN supplier label: two-tier foldable plastic desktop/kitchen rack USD 5.90, MOQ 2. No dated functional innovation established."
+    },
+    {
+      "id": "EV-0032",
+      "url": "https://www.meesho.com/foldable-2-tier-spice-storage-rack-for-kitchen-countertop-organizer-shelf-for-masala-containers-jars-and-bottles/p/hkw43k",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Adjacent stainless steel foldable two-tier rack INR 338, sold by Human Kitchen Care; not exact material/SKU."
+    },
+    {
+      "id": "EV-0033",
+      "url": "https://www.meesho.com/foldable-spice-rack-with-two-tiers-multipurpose-kitchen-organizer-bracket-shelf-rackskitchen-storagekitchen-organizer-items-and-storage-small-kitchen-rackspice-racks-for-kitchenwrought-cutlery-standcutlery-holdercutlery-stand/p/6ie4w7",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Adjacent two-tier foldable rack INR 433, 779 ratings and 281 reviews displayed, dated review 17 May 2025; same broad function predates novelty window."
+    },
+    {
+      "id": "EV-0034",
+      "url": "https://uwinmats.com/product/waterproof-inflatable-outdoor-dog-bed/",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Guangzhou Uwin Houseware, Huadu district Guangzhou China: waterproof inflatable outdoor dog bed with removable cover; B2B quote required, standard MOQ 500 per design."
+    },
+    {
+      "id": "EV-0035",
+      "url": "https://uwinmats.com/meet-uwin-at-the-140th-canton-fair/",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "21 September 2026 announcement lists inflatable outdoor dog mats for Oct 23–27 Canton Fair; exhibit date is not confirmed exact commercial launch."
+    },
+    {
+      "id": "EV-0036",
+      "url": "https://take.app/zivopets/p/cmpkpt37o00000ckga0r4i6l3",
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "tier": "Verified",
+      "claim": "Indian-facing Emily Pets medium inflatable bed EP-DB-YBA4 listed INR 2118; comparable not identical, no purchase metrics."
     }
   ],
   "marketIntelligence": [
@@ -658,6 +957,14 @@ window.M2_RESEARCH = {
   },
   "costHistory": [],
   "reports": [
+    {
+      "checkedAt": "2026-12-07T10:41:37+05:30",
+      "modes": [
+        "Hourly signal scan"
+      ],
+      "qualifiedCount": 0,
+      "summary": "China-first scan: 3 distinct exact supplier-linked screening records, one pending and two rejected; 11 new evidence records. ZMaker low MOQ and recent Indian comparator manufacture signal; launch and dated purchase demand unverified. Uwin Canton Fair product screened out for MOQ 500; Shantou rack screened out for price and prior competition. Fresh candidate quota not met; no domestic sourcing, scoring, allocation or spending."
+    },
     {
       "checkedAt": "2026-12-07T10:30:40+05:30",
       "modes": [
