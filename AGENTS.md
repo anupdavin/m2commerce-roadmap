@@ -50,3 +50,7 @@
 
 ## IR metrics-first qualification contract
 - Mandatory `research/AGENT.md` metrics-first gate and `research/memory/state.js` metricsPolicy apply to all independent research runs. Do not present discovery-only ideas as viable products. Preserve evidence, nulls, previous research and task IDs. The chart exposes commercial metrics and missing gates inline; tests enforce evidence-linked base economics, downside and test cap. No fabricated forecasts or purchase authority.
+
+## Revision 6 — G-01 goal block (proposed)
+- The goal block above the legend is part of the flowchart, not a dashboard; it states the intended outcome and owner decision fields without changing stage IDs or progress.
+- Keep outcome, launch definition, target date, budget cap and hard gates in that order; empty values show “Not set. Owner to define.” Draft values must show “Draft, awaiting owner confirmation”. Only the owner confirms values. Keep static markup and businessGoal data synchronized; browser tests enforce this. No stock authorization is implied by draft gates.

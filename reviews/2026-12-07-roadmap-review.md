@@ -450,7 +450,7 @@ Maintained by the developer agent. Statuses: Open, Fixed, Rejected, Needs owner.
 
 | Finding | Status | Commit | Evidence | Notes |
 |---|---|---|---|---|
-| G-01 | Open | | | |
+| G-01 | Open | See linked review PR | Goal structure and browser assertions added | Implementation proposed; baseline and screenshot verification pending; launch definition, date, budget and gate approval need owner. Awaiting independent re-review. |
 | G-02 | Open | | | |
 | G-03 | Open | | | |
 | G-04 | Open | | | |

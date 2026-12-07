@@ -7,6 +7,7 @@ fs.mkdirSync('test-results',{recursive:true});
 for(const width of [320,390,1280]){
 const page=await browser.newPage({viewport:{width,height:900}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
 await page.goto(pathToFileURL(path.resolve('index.html')).href);
+const goal=page.locator('#business-goal');assert.ok(await goal.isVisible());const fields=goal.locator('[data-goal-field]');assert.equal(await fields.count(),5);const goalData=await page.evaluate(()=>businessGoal);for(let j=0;j<goalData.length;j++){const field=fields.nth(j),g=goalData[j];assert.equal(await field.getAttribute('data-goal-state'),g.state);assert.equal(await field.getAttribute('data-goal-field'),g.key);assert.equal(await field.locator('dt').textContent(),g.label);if(g.state==='empty')assert.equal(await field.locator('dd').textContent(),'Not set. Owner to define.');else {for(const value of (Array.isArray(g.value)?g.value:[g.value]))assert.ok((await field.locator('dd').textContent()).includes(value));assert.equal(await field.locator('.goal-draft').textContent(),'Draft, awaiting owner confirmation');}}assert.ok(await goal.evaluate(n=>n.scrollWidth<=n.clientWidth+1));await page.screenshot({path:'test-results/'+width+'-goal.png'});
 const hits=page.locator('.hit');assert.equal(await hits.count(),24);assert.equal(await page.locator('dialog').count(),0);
 for(let i=0;i<24;i++){
 const hit=hits.nth(i), id=await hit.getAttribute('aria-controls'), detail=page.locator('[id="'+id+'"]');
