@@ -25,7 +25,38 @@ window.M2_RESEARCH = {
       "disproof": "Comparable Indian metal card at lower price or no willingness to pay.",
       "customerHypothesis": "Adult commuters and travelers; Chennai/Tamil Nadu pilot; Tamil/English creative; demographic split unverified.",
       "creativeHook": "Forgot cutlery at lunch? Wallet-to-meal demo.",
-      "confidence": "Low commercial confidence; campaign evidence only."
+      "confidence": "Low commercial confidence; campaign evidence only.",
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 499,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0003"
+          ],
+          "method": "Adjacent listing price, not attainable price for this product"
+        },
+        "supplierUnitPriceInr": null,
+        "supplierMoq": null,
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null
+      },
+      "viabilityStatus": "Discovery only — insufficient commercial metrics",
+      "complianceStatus": "Unverified"
     },
     {
       "id": "IR-0002",
@@ -50,7 +81,38 @@ window.M2_RESEARCH = {
       "disproof": "Tea-only alternatives satisfy demand or full kit cannot meet price/margin and safety gates.",
       "customerHypothesis": "Adult travel and coffee/tea enthusiasts; Tamil Nadu urban pilot; Tamil/English; purchase demographics unverified.",
       "creativeHook": "Two brewing rituals, one packed kit; demonstrate on stable surface.",
-      "confidence": "Low commercial confidence; campaign evidence only."
+      "confidence": "Low commercial confidence; campaign evidence only.",
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 800,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0006"
+          ],
+          "method": "Adjacent listing price, not attainable price for this product"
+        },
+        "supplierUnitPriceInr": null,
+        "supplierMoq": null,
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null
+      },
+      "viabilityStatus": "Discovery only — insufficient commercial metrics",
+      "complianceStatus": "Unverified"
     }
   ],
   "rejections": [],
@@ -103,7 +165,8 @@ window.M2_RESEARCH = {
   "learnings": [
     "Legacy scout findings are historical, not verified independent leads. Recheck original sources before scoring.",
     "Do not confuse social engagement or unavailable marketplace results with purchase demand or market absence.",
-    "Look for functional gaps, but verify adjacent Indian listings before claiming absence. A funded campaign does not establish Indian demand or available wholesale pricing."
+    "Look for functional gaps, but verify adjacent Indian listings before claiming absence. A funded campaign does not establish Indian demand or available wholesale pricing.",
+    "Metrics-first policy: overseas campaign funding, adjacent list prices, engagement and demographic hypotheses are not commercial qualification. Keep historic discoveries visible but separate from viable shortlist; no estimated success probability."
   ],
   "checkpoints": {
     "bootstrapCompleted": true,
@@ -181,5 +244,39 @@ window.M2_RESEARCH = {
       "decision": "Reject",
       "reason": "Reject source; exact competitor missing."
     }
-  ]
+  ],
+  "metricsPolicy": {
+    "version": 1,
+    "required": [
+      "launchDate",
+      "indiaDemandPrimary",
+      "indiaDemandSecondary",
+      "activeIndianSellers",
+      "indianComparablePriceInr",
+      "supplierUnitPriceInr",
+      "supplierMoq",
+      "packedWeightGrams",
+      "landedCostInr",
+      "sellingPriceInr",
+      "netRevenueInr",
+      "packagingInr",
+      "deliveryInr",
+      "marketplaceFeeInr",
+      "cacInr",
+      "returnsRtoCostInr",
+      "contributionInr",
+      "marginPct",
+      "downsideContributionInr",
+      "testCapitalInr"
+    ],
+    "thresholds": {
+      "minContributionInr": 100,
+      "minMarginPct": 25,
+      "maxTestCapitalInr": 15000,
+      "priceMinInr": 399,
+      "priceMaxInr": 1499,
+      "noveltyMonths": 6
+    },
+    "decision": "Only verified or defensibly estimated commercial metrics; no assumed inputs for qualification. Downside must be non-negative. No sample authorization."
+  }
 };

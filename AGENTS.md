@@ -47,3 +47,6 @@
 
 ## Independent research memory — IR (3.1.6 supporting branch)
 - Read research/AGENT.md and research/memory/state.js before each independent run. These are the independent agent contract and durable memory; scout-data.js remains legacy history and is read only for deduplication. Historical Rambo instructions above apply only to that retired workflow, not this agent. Preserve all business IDs and status. IR.1–IR.6 are supporting references, not business stage IDs. Do not renumber. No hourly heartbeat commits. Validate research memory schema and inline expand/collapse at every release. No purchasing authority.
+
+## IR metrics-first qualification contract
+- Mandatory `research/AGENT.md` metrics-first gate and `research/memory/state.js` metricsPolicy apply to all independent research runs. Do not present discovery-only ideas as viable products. Preserve evidence, nulls, previous research and task IDs. The chart exposes commercial metrics and missing gates inline; tests enforce evidence-linked base economics, downside and test cap. No fabricated forecasts or purchase authority.
