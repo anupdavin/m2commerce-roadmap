@@ -269,6 +269,188 @@ window.M2_RESEARCH = {
       },
       "viabilityStatus": "Screened signal only — outside target MRP; commercial viability unverified",
       "complianceStatus": "Unverified"
+    },
+    {
+      "id": "IR-0006",
+      "name": "TEMPT Konekt 15-in-1 accessory kit",
+      "key": "konekt ts1226|tempt",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0015",
+        "EV-0016",
+        "EV-0017"
+      ],
+      "openItems": [
+        "Confirm exact launch date, two dated Indian demand signals, comparable competing sellers and functional differentiation.",
+        "Confirm wholesale tax basis, stock, line MOQ, packed weight and authorized resale terms.",
+        "Gross retail minus catalogue price INR 224 (23.6% of retail), not contribution; obtain lower sourcing rate and verify all costs and compliance."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 949,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0016"
+          ],
+          "method": "Brand listed retail incl tax, not achieved M2Commerce price"
+        },
+        "supplierUnitPriceInr": {
+          "value": 725,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0017"
+          ],
+          "method": "Published catalogue rate; tax basis and availability unconfirmed"
+        },
+        "supplierMoq": null,
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Price spread unattractive; not qualified",
+      "complianceStatus": "Unverified",
+      "supplierUrl": "https://www.shanb2b.com/products/tempt-konekt-15-in-1-travel-charger-cleaning-kit-black"
+    },
+    {
+      "id": "IR-0007",
+      "name": "EO Desk Station Lite",
+      "key": "desk station lite|everyday organisers",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0018",
+        "EV-0019",
+        "EV-0020",
+        "EV-0021"
+      ],
+      "openItems": [
+        "Verify stock and beige variant, reseller authorization and packed weight.",
+        "Two dated Indian demand metrics, seller scope, functional novelty and exact launch date remain open.",
+        "Verify packaging/delivery/fees/CAC/returns/compliance and achievable retail. Inventory-only cash estimate 30 x INR 295 = INR 8850, not all-in test capital."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 499,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0019"
+          ],
+          "method": "Brand displayed retail including tax; availability ambiguous"
+        },
+        "supplierUnitPriceInr": {
+          "value": 250,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0020"
+          ],
+          "method": "Published wholesale per unit excluding GST"
+        },
+        "supplierMoq": {
+          "value": 30,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0020"
+          ],
+          "method": "Published minimum order units"
+        },
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Priority sourcing follow-up; demand and contribution unverified",
+      "complianceStatus": "Unverified",
+      "supplierUrl": "https://majesticgifting.com/gifts/eo-desk-station-lite-stand-beige-benda0"
+    },
+    {
+      "id": "IR-0008",
+      "name": "Wonderchef Modena bowl with strainer and grater",
+      "key": "modena 63155140|wonderchef dmw export",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0022",
+        "EV-0023",
+        "EV-0024",
+        "EV-0025"
+      ],
+      "openItems": [
+        "Confirm dated launch/material functional improvement; price history alone is insufficient.",
+        "Verify independent dated demand metrics; cumulative 100 counter is not purchase count or review growth.",
+        "Exact supplier SKU, price, MOQ, packed weight, freight, authorization, food-contact compliance and full economics missing."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": {
+          "value": 1,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0023"
+          ],
+          "method": "One visible seller on this single Flipkart page only; not market-wide count"
+        },
+        "indianComparablePriceInr": {
+          "value": 673,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0023"
+          ],
+          "method": "Exact named Flipkart listing, observed retail not achieved selling price"
+        },
+        "supplierUnitPriceInr": null,
+        "supplierMoq": null,
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Fresh listing signal only; novelty and commercial viability unverified",
+      "complianceStatus": "Unverified"
     }
   ],
   "rejections": [],
@@ -372,6 +554,83 @@ window.M2_RESEARCH = {
       "checkedAt": "2026-12-07T10:15:00+05:30",
       "tier": "Verified",
       "claim": "500ml cordless blender, MRP ₹5995; November investor presentation lists new launches, exact launch date and novelty unverified."
+    },
+    {
+      "id": "EV-0015",
+      "url": "https://front-staging.varindia.com/news/tempt-launches-konekt-a-15-in-1-travel-accessory-kit-for-on-the-go-professionals",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "25 September 2026 launch coverage: retractable 60W USB-C cable, adapters, cleaning tools, stand and storage; INR 949 announced price. Coverage date is not independently verified exact launch date."
+    },
+    {
+      "id": "EV-0016",
+      "url": "https://temptindia.com/products/konekt-60w-multi-functional-accessory-kit",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "Brand lists INR 949 inclusive of tax, six-month warranty and add-to-cart. No sales count established."
+    },
+    {
+      "id": "EV-0017",
+      "url": "https://www.shanb2b.com/products/tempt-konekt-15-in-1-travel-charger-cleaning-kit-black",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "Chennai distributor lists TS1226 at INR 725 per piece, combined basket minimum INR 4000; six pieces of this line alone clear minimum. Stock, invoice tax basis and final terms subject to confirmation."
+    },
+    {
+      "id": "EV-0018",
+      "url": "https://businessnewsforprofit.com/business/xechs-everyday-organisers-expands-sustainable-range-with-new-product-launches/",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "28 September 2026 launch coverage names Desk Station Lite and reports rice husk composite. Exact launch date not independently verified."
+    },
+    {
+      "id": "EV-0019",
+      "url": "https://www.everydayorganisers.com/products/desk-station-lite-6-in-1-pen-stand-desk-organiser-and-phone-holder",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "Brand page lists INR 499 tax-inclusive, 35% rice husk composite, dimensions 13.3 x 8.5 x 25.5 cm, desk storage and phone/headphone/glasses holders. Page simultaneously displays Coming Soon and Add to cart; availability uncertain."
+    },
+    {
+      "id": "EV-0020",
+      "url": "https://majesticgifting.com/gifts/eo-desk-station-lite-stand-beige-benda0",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "Exact named corporate gift SKU lists INR 250 plus GST, MOQ 30 units, stated delivery in 10 days; INR 7500 for 30 excluding GST. Title beige, description black, confirm variant."
+    },
+    {
+      "id": "EV-0021",
+      "url": "https://majesticgifting.com/gifts?category=Office+essentials&page=3",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "Catalogue lists Desk Station Lite beige INR 250 +18% GST = INR 295 cash per unit."
+    },
+    {
+      "id": "EV-0022",
+      "url": "https://www.wonderchef.com/products/modena-stainless-steel-bowl-with-strainer-grater-multi-slot-lid-for-fine-coarse-grating-food-grade-non-corrosive-sturdy-use-to-mix-grate-wash-serve-anti-skid-1-year-warranty",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "SKU 63155140 listed at INR 699 with 4.6/5 and 100 ratings/reviews counter; three-piece nesting bowl, strainer and grater. Manufacturer identified as DMW Export Pvt Ltd, Haryana. Counter is cumulative, not dated growth or sales."
+    },
+    {
+      "id": "EV-0023",
+      "url": "https://1.www.flipkart.com/wonderchef-modena-stainless-steel-bowl-grater-strainer/p/itme5489cc5718ae",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "Exact named Modena product listed INR 673, one visible seller Wonderchef Home Apl; not an exhaustive seller count."
+    },
+    {
+      "id": "EV-0024",
+      "url": "https://www.cheapestinindia.com/price-history/modena-stainless-steel-bowl-with-strainer-grater-or-multi-slot-lid-for-finecoarse-grating-or-food-grade-non-corrosive-sturdy-or-use-to-mix-grate-wash-serve-or-anti-skid-or-1-year-warranty--6ad3dde44f5e4226f7f9d9f2",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "Price tracker shows INR 749 on 11 November and INR 699 on 12 November and 7 December 2026; tracking start is not launch date."
+    },
+    {
+      "id": "EV-0025",
+      "url": "https://dmwexports.com/products/bowls-colanders/",
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "tier": "Verified",
+      "claim": "Named manufacturer's general wholesale bowls/colanders page, bulk supply offered; no exact SKU quote, MOQ or freight."
     }
   ],
   "marketIntelligence": [
@@ -399,6 +658,14 @@ window.M2_RESEARCH = {
   },
   "costHistory": [],
   "reports": [
+    {
+      "checkedAt": "2026-12-07T10:30:40+05:30",
+      "modes": [
+        "Hourly signal scan"
+      ],
+      "qualifiedCount": 0,
+      "summary": "Three new in-band product signals, 11 new source observations; two September launch announcements and one November price-history signal (launch unknown). EO Desk Station Lite strongest sourcing follow-up with MOQ 30, INR 250 ex GST; no qualified leads, no scores or allocations. No spending."
+    },
     {
       "checkedAt": "2026-12-07T10:15:00+05:30",
       "modes": [
