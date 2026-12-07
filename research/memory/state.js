@@ -1111,9 +1111,15 @@ window.M2_RESEARCH = {
       "Alibaba",
       "AliExpress",
       "Made-in-China",
-      "Global Sources"
+      "Global Sources",
+      "Taobao",
+      "Temu"
     ],
     "qualification": "Exact China source listing and verified evidence of supplier location/origin; all existing metrics and pilot gates remain mandatory.",
-    "historicalRecords": "Retain prior domestic evidence; not eligible as new China discoveries without material China sourcing evidence."
+    "historicalRecords": "Retain prior domestic evidence; not eligible as new China discoveries without material China sourcing evidence.",
+    "channelNotes": {
+      "Taobao": "China domestic retail discovery; verify exact seller, origin and legal export route.",
+      "Temu": "Export-market retail discovery; verify India delivery, seller origin and resale terms; not presumed wholesale."
+    }
   }
 };
