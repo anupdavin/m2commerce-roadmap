@@ -651,6 +651,220 @@ window.M2_RESEARCH = {
         "EV-0034"
       ],
       "supplierUrl": "https://uwinmats.com/product/waterproof-inflatable-outdoor-dog-bed/"
+    },
+    {
+      "id": "IR-0012",
+      "name": "Kingod 325ml collapsible ice-ball maker cup",
+      "key": "325ml collapsible ice ball maker cup|shenzhen kingod",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0038",
+        "EV-0039",
+        "EV-0040",
+        "EV-0041",
+        "EV-0042",
+        "EV-0037"
+      ],
+      "openItems": [
+        "Confirm 100-piece tier as actual MOQ and smaller trial option; verify alternate 355ml exact variant.",
+        "Establish dated functional launch and two independent dated India demand metrics; Temu search hit direct page unreadable, Taobao exact listing unavailable.",
+        "Confirm shipping quote, food-contact compliance, material test documents and leak durability; 100 pieces would weigh 50kg based on listed package weight. Full costs unknown."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 390,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0040"
+          ],
+          "method": "Third-party Amazon deal observation, not live checkout or achieved price"
+        },
+        "supplierUnitPriceInr": {
+          "value": 167.24,
+          "tier": "Estimated",
+          "evidenceIds": [
+            "EV-0039",
+            "EV-0037"
+          ],
+          "method": "Upper advertised USD price x 92.9088, before freight/payment spread"
+        },
+        "supplierMoq": null,
+        "packedWeightGrams": {
+          "value": 500,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0038"
+          ],
+          "method": "Manufacturer listed gross package weight"
+        },
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Temu-indexed discovery signal corroborated by exact Chinese manufacturer; no proven launch or commercial qualification.",
+      "complianceStatus": "Unverified",
+      "supplierCountry": "CN",
+      "supplierCountryEvidenceIds": [
+        "EV-0038"
+      ],
+      "supplierUrl": "https://kingod.en.made-in-china.com/product/fPyUKIEXsmWG/China-2-in-1-Silicone-Collapsible-Cup-Ice-Ball-Maker-with-Straw-BPA-Free-Leak-Proof-Foldable-Travel-Ice-Mold-Cup-for-Outdoor-Sports.html"
+    },
+    {
+      "id": "IR-0013",
+      "name": "Actreal 360 rotating folding wooden book stand",
+      "key": "360 rotating folding wooden book stand 1601828619756|shenzhen actreal",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0043",
+        "EV-0044",
+        "EV-0045",
+        "EV-0037"
+      ],
+      "openItems": [
+        "Confirm supplier current pricing, weight, actual launch and novel function versus existing stand.",
+        "Retail comparisons INR1799 and 2749 exceed target; substantiate <=1499 selling price or documented exception.",
+        "One retailer purchase claim only, not exact SKU; independent dated demand and all import costs missing."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 1799,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0044"
+          ],
+          "method": "Adjacent PANCA dated tracked price Nov20, not exact SKU"
+        },
+        "supplierUnitPriceInr": {
+          "value": 854.76,
+          "tier": "Estimated",
+          "evidenceIds": [
+            "EV-0043",
+            "EV-0037"
+          ],
+          "method": "Upper displayed USD9.20 converted at indicative rate; older snapshot, no quote"
+        },
+        "supplierMoq": {
+          "value": 1,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0043"
+          ],
+          "method": "Displayed MOQ"
+        },
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Small-MOQ discovery; adjacent demand signal, freshness and target economics unverified.",
+      "complianceStatus": "Unverified",
+      "supplierCountry": "CN",
+      "supplierCountryEvidenceIds": [
+        "EV-0043"
+      ],
+      "supplierUrl": "https://www.alibaba.com/pla/2026-New-Trending-360-Rotate-Adjustable_1601828619756.html?biz=pla&mark=google_shopping&pcy=au_en&product_id=1601828619756&searchText=tablet+pc+stands"
+    },
+    {
+      "id": "IR-0014",
+      "name": "YKD XKS-02268 rotating cooling-fan stand",
+      "key": "xks-02268 rotating cooling fan stand|shenzhen yongkaida",
+      "class": "Further investigation",
+      "score": null,
+      "qualified": false,
+      "evidenceIds": [
+        "EV-0046",
+        "EV-0047",
+        "EV-0048",
+        "EV-0037"
+      ],
+      "openItems": [
+        "Exact direct listing unreadable; confirm product size, capacity, stock, supplier pricing, packed weight and actual India freight. Temu direct comparator page unreadable.",
+        "Verify dated launch or functional improvement, independent India purchase metrics, and all electronics/import compliance and economics."
+      ],
+      "metrics": {
+        "launchDate": null,
+        "indiaDemandPrimary": null,
+        "indiaDemandSecondary": null,
+        "activeIndianSellers": null,
+        "indianComparablePriceInr": {
+          "value": 1399,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0047"
+          ],
+          "method": "Adjacent dual-fan model, not exact SKU"
+        },
+        "supplierUnitPriceInr": {
+          "value": 369.78,
+          "tier": "Estimated",
+          "evidenceIds": [
+            "EV-0046",
+            "EV-0037"
+          ],
+          "method": "Upper related-card USD3.98 x indicative FX; exact detail unavailable"
+        },
+        "supplierMoq": {
+          "value": 10,
+          "tier": "Verified",
+          "evidenceIds": [
+            "EV-0046"
+          ],
+          "method": "Related product card listed MOQ, not confirmed quote"
+        },
+        "packedWeightGrams": null,
+        "landedCostInr": null,
+        "sellingPriceInr": null,
+        "netRevenueInr": null,
+        "packagingInr": null,
+        "deliveryInr": null,
+        "marketplaceFeeInr": null,
+        "cacInr": null,
+        "returnsRtoCostInr": null,
+        "contributionInr": null,
+        "marginPct": null,
+        "downsideContributionInr": null,
+        "testCapitalInr": null,
+        "pilotUnits": null
+      },
+      "viabilityStatus": "Preliminary screening only; direct SKU page inaccessible; not a verified fresh China candidate.",
+      "complianceStatus": "Unverified",
+      "supplierCountry": "CN",
+      "supplierCountryEvidenceIds": [
+        "EV-0046"
+      ],
+      "supplierUrl": "https://www.alibaba.com/product-detail/YKD-XKS-02268-Integrating-Desktop-Rotatable_1601551501497.html"
     }
   ],
   "rejections": [
@@ -930,6 +1144,90 @@ window.M2_RESEARCH = {
       "checkedAt": "2026-12-07T10:41:37+05:30",
       "tier": "Verified",
       "claim": "Indian-facing Emily Pets medium inflatable bed EP-DB-YBA4 listed INR 2118; comparable not identical, no purchase metrics."
+    },
+    {
+      "id": "EV-0037",
+      "url": "https://www.mataf.net/en/currency/converter-USD-INR",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "7 December 2026 source reports USD/INR 92.9088; indicative conversion, not actual remittance or customs rate."
+    },
+    {
+      "id": "EV-0038",
+      "url": "https://kingod.en.made-in-china.com/product/fPyUKIEXsmWG/China-2-in-1-Silicone-Collapsible-Cup-Ice-Ball-Maker-with-Straw-BPA-Free-Leak-Proof-Foldable-Travel-Ice-Mold-Cup-for-Outdoor-Sports.html",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Exact 325ml folding ice mold cup; Shenzhen Kingod listing declares Shenzhen China origin, packed gross weight 0.500kg, 12x12x16cm; freight requires quote; supplier certification statements not independently checked. Sample price US$100 shown."
+    },
+    {
+      "id": "EV-0039",
+      "url": "https://www.sourcingai.com/smart-products/kingod/2-in-1-silicone-collapsible-cup-ice-ball-maker-with-straw-bpa-free-leak-proof-foldable-travel-ice-mold-cup-for-outdoor-sports-GWmsXEIKUyPf",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Made-in-China powered exact named Shenzhen Kingod product lists USD 1.55–1.80 for 100 pieces; quantity tier and availability not confirmed."
+    },
+    {
+      "id": "EV-0040",
+      "url": "https://couponsmint.com/deal/nalniz-3-1-collapsible-silicone-cup-ice-ball-maker-nal-cscbm01bc-camping",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Indian Amazon deal tracker updated Dec 7 2026 10:35 displays NALNIZ comparable at INR390, not confirmed live Amazon checkout or demand."
+    },
+    {
+      "id": "EV-0041",
+      "url": "https://www.fruugoindia.com/2-in-1-collapsible-silicone-ice-ball-maker-cup-reusable-portable-ice-sphere-mold-with-straw-lid-easy-demolding-leakproof-travel-tumbler-for-coffe/p-489253726-1011926101",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "India-facing cross-border comparable INR949 plus INR480.49 shipping, two sellers displayed for that listing, not market-wide."
+    },
+    {
+      "id": "EV-0042",
+      "url": "https://homegarden.alibaba.com/product/ice-cup",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Alibaba guide lists similar 355ml Guangzhou Anxin foldable ice cup USD2.71–2.98 MOQ5; direct SKU equivalence and exact quote not established."
+    },
+    {
+      "id": "EV-0043",
+      "url": "https://www.alibaba.com/pla/2026-New-Trending-360-Rotate-Adjustable_1601828619756.html?biz=pla&mark=google_shopping&pcy=au_en&product_id=1601828619756&searchText=tablet+pc+stands",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Readable exact Alibaba card: Shenzhen Actreal Technology Co., Ltd., CN, 360 rotating folding wooden book stand with page holder USD6.90–9.20 MOQ1, 5.0/5.0 with 12 reviews displayed; crawl snapshot older than today's search snippet; confirm live pricing. 2026 title not proof of launch."
+    },
+    {
+      "id": "EV-0044",
+      "url": "https://www.cheapestinindia.com/price-history/panca-adjustable-book-stand-for-reading-and-laptop-stand-for-desk-or-360-rotating-base-wooden-book-holder-or-multi-angle-cookbook-textbook-tablet-and-laptop-stand-for-study-office-and-home-use--6a23d6fb61aa489c41ca9d69",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Indian comparable PANCA price tracker from June17 to Nov20 2026 records INR1799 latest Nov20 and INR2399 June17, 4.5/5; not current checkout."
+    },
+    {
+      "id": "EV-0045",
+      "url": "https://wudinox.com/product/bookorbit-360/",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Indian comparable BookOrbit 360 lists INR2749 and site-reported 60+ bought in past month; rolling window anchored to retrieved page, not audited sales, not same SKU."
+    },
+    {
+      "id": "EV-0046",
+      "url": "https://www.alibaba.com/pla/2026-New-Trending-360-Rotate-Adjustable_1601828619756.html?biz=pla&mark=google_shopping&pcy=au_en&product_id=1601828619756&searchText=tablet+pc+stands",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Related product card on readable Alibaba page identifies YKD XKS-02268 Shenzhen Yongkaida Tech Co., Ltd. CN foldable metal rotating tablet/laptop stand with cooling fan USD3.69–3.98 MOQ10. Exact product-detail page opened but returned zero readable lines, price and identity are card observations only."
+    },
+    {
+      "id": "EV-0047",
+      "url": "https://mrtoys.in/product/fenchris-zj-040-metal-laptop-stand-with-dual-fans-adjustable-foldable-laptop-cooling-stand-with-360-rotation",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Comparable Fenchris ZJ-040 metal rotating laptop stand dual fans INR1399 tax inclusive, in stock; not equivalent SKU or fan configuration."
+    },
+    {
+      "id": "EV-0048",
+      "url": "https://iball.co.in/products/ls450",
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "tier": "Verified",
+      "claim": "Comparable iBall LS450 INR3999, dual fans, 1.5kg net weight, declared China origin; not YKD weight or price."
     }
   ],
   "marketIntelligence": [
@@ -957,6 +1255,14 @@ window.M2_RESEARCH = {
   },
   "costHistory": [],
   "reports": [
+    {
+      "checkedAt": "2026-12-07T10:51:59+05:30",
+      "modes": [
+        "Hourly signal scan"
+      ],
+      "qualifiedCount": 0,
+      "summary": "Taobao/Temu-inclusive China scan: three distinct screened products, two readable exact China supplier pages and one readable related product card (direct detail inaccessible). Temu search signals only; direct pages unreadable. Taobao, 1688, AliExpress and Global Sources exact listings not verified. No confirmed six-month launches or qualified products; no new scores or allocations. Indian retail benchmarking only."
+    },
     {
       "checkedAt": "2026-12-07T10:41:37+05:30",
       "modes": [
