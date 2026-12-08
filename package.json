@@ -1,0 +1,13 @@
+{
+  "name": "m2commerce-roadmap",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/structure.test.cjs tests/ai-structure.test.cjs tests/scout.test.cjs tests/research-memory.test.cjs && node tests/browser.cjs && node tests/ai-browser.cjs",
+    "preview": "python3 -m http.server 8000",
+    "hooks:install": "git config core.hooksPath .githooks"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}

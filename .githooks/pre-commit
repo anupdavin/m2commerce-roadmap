@@ -1,0 +1,30 @@
+#!/bin/sh
+set -eu
+
+root=$(git rev-parse --show-toplevel)
+proof=$(git rev-parse --path-format=absolute --git-path pre-commit-proof)
+rm -f "$proof"
+tree=$(git write-tree)
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+trap 'exit 1' HUP INT TERM
+
+# Test the proposed commit, including newly staged files.
+git checkout-index --all --prefix="$snapshot/"
+ln -s "$root/node_modules" "$snapshot/node_modules"
+results="$root/test-results/pre-commit"
+mkdir -p "$results"
+
+status=0
+(cd "$snapshot" && npm test) > "$results/test.log" 2>&1 || status=$?
+cat "$results/test.log"
+if [ -d "$snapshot/test-results" ]; then
+  cp -R "$snapshot/test-results/." "$results/"
+fi
+[ "$status" -eq 0 ] || exit "$status"
+[ "$tree" = "$(git write-tree)" ] || {
+  echo "Staged files changed during verification. Retry the commit." >&2
+  exit 1
+}
+printf '%s\n' "$tree" > "$proof"
+echo "Pre-commit verification passed. Log and screenshots: $results"
