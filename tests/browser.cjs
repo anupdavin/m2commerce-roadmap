@@ -58,8 +58,8 @@ await page.goto(pathToFileURL(path.resolve('index.html')).href);
 await verifyGoal(page, width);
 const hits=page.locator('.hit');assert.equal(await hits.count(),24);assert.equal(await page.locator('dialog').count(),0);
 const expectedStatuses = [
- ["1.1", "◷ Complete, verification open"],
- ["1.2", "✓ Completed"],
+ ["1.1", "✓ Completed"],
+ ["1.2", "◷ Complete, verification open"],
  ["2.1", "◷ Complete, verification open"],
  ["2.2", "◷ Complete, verification open"],
  ["2.3", "◷ Current · confirmation needed"],
@@ -71,20 +71,21 @@ for (const [id, label] of expectedStatuses) {
  assert.ok((await node.getAttribute("aria-label")).includes(label.slice(2)));
 }
 assert.deepEqual(await page.evaluate(() => [
- stageStatus("1.1", ["Ready", "Not verified"]),
- stageStatus("1.1", ["Ready", "Ready"]),
- stageStatus("1.1", ["Ready", "Not verified", "Pending"]),
+ stageStatus("1.2", ["Ready", "Not verified"]),
+ stageStatus("1.2", ["Ready", "Ready"]),
+ stageStatus("1.2", ["Ready", "Not verified", "Pending"]),
  stageStatus("4.2", ["Ready", "Conditional"]),
  stageStatus("4.2", ["Conditional"]),
  stageStatus("2.3", ["Ready", "Ready"]),
  stageStatus("4.1", ["Ready", "Pending", "In progress"])
 ]), ["verification-open", "done", "pending", "done", "pending", "done", "in-progress"]);
-assert.deepEqual(await page.locator('[data-group-id="1"] [data-step-id]').evaluateAll(ns=>ns.map(n=>n.dataset.stepId)),['1.2','1.1']);
-assert.ok(await page.locator('[data-group-id="1"] > .group-body > .flow-caption.reordered').isVisible());
+assert.deepEqual(await page.locator('[data-group-id="1"] [data-step-id]').evaluateAll(ns=>ns.map(n=>n.dataset.stepId)),['1.1','1.2']);
+assert.equal(await page.locator('[data-group-id="1"] > .group-body > .flow-caption.reordered').count(),0);
 for(let pos=0;pos<24;pos++){
 const hit=hits.nth(pos), i=Number(await hit.getAttribute('data-index')), id=await hit.getAttribute('aria-controls'), detail=page.locator('[id="'+id+'"]');
 assert.equal(await detail.isVisible(),false);await hit.click();assert.ok(await detail.isVisible());assert.equal(await hit.getAttribute('aria-expanded'),'true');
 assert.ok(await detail.evaluate(n=>n.previousElementSibling===n.parentElement.querySelector('.hit')));
+assert.equal(await detail.evaluate(n=>getComputedStyle(n).borderLeftWidth),'0px');
 const expected=await page.evaluate(index=>stageIds[index]+" · "+data[index][0],i);
 assert.equal(await detail.locator('[data-part="detail-title"]').textContent(),expected);assert.equal(await detail.locator('.panel-head').isVisible(),false);assert.equal(await detail.evaluate(n=>getComputedStyle(n).position),'static');
 const refs=await detail.locator('.item-ref').allTextContents();const prefix=await page.evaluate(index=>stageIds[index]+".",i);assert.equal(new Set(refs).size,refs.length);assert.ok(refs.every(r=>r.startsWith(prefix)));
@@ -93,7 +94,7 @@ assert.ok(await criteria.count() > 0);
 const criterionRefs = (await criteria.locator(".criterion-state").allTextContents())
  .flatMap(label => label.split(" · ")[1].split(", "));
 assert.deepEqual(criterionRefs.sort(), refs.filter(ref => ref.startsWith(prefix + "2.")).sort());
-if (["1.1.", "2.1.", "2.2."].includes(prefix)) {
+if (["1.2.", "2.1.", "2.2."].includes(prefix)) {
  assert.equal(await criteria.locator(".not-verified").count(), 1);
 }
 if (prefix === "4.1.") {
