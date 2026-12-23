@@ -63,7 +63,7 @@ const expectedStatuses = [
  ["2.1", "◷ Complete, verification open"],
  ["2.2", "◷ Complete, verification open"],
  ["2.3", "◷ Current · confirmation needed"],
- ["4.1", "○ Pending"]
+ ["4.1", "◷ In progress · verification pending"]
 ];
 for (const [id, label] of expectedStatuses) {
  const node = page.locator(`[data-step-id="${id}"]`);
@@ -76,8 +76,9 @@ assert.deepEqual(await page.evaluate(() => [
  stageStatus("1.1", ["Ready", "Not verified", "Pending"]),
  stageStatus("4.2", ["Ready", "Conditional"]),
  stageStatus("4.2", ["Conditional"]),
- stageStatus("2.3", ["Ready", "Ready"])
-]), ["verification-open", "done", "pending", "done", "pending", "done"]);
+ stageStatus("2.3", ["Ready", "Ready"]),
+ stageStatus("4.1", ["Ready", "Pending", "In progress"])
+]), ["verification-open", "done", "pending", "done", "pending", "done", "in-progress"]);
 for(let i=0;i<24;i++){
 const hit=hits.nth(i), id=await hit.getAttribute('aria-controls'), detail=page.locator('[id="'+id+'"]');
 assert.equal(await detail.isVisible(),false);await hit.click();assert.ok(await detail.isVisible());assert.equal(await hit.getAttribute('aria-expanded'),'true');
@@ -93,15 +94,18 @@ assert.deepEqual(criterionRefs.sort(), refs.filter(ref => ref.startsWith(prefix 
 if (["1.1.", "2.1.", "2.2."].includes(prefix)) {
  assert.equal(await criteria.locator(".not-verified").count(), 1);
 }
+if (prefix === "4.1.") {
+ assert.equal(await criteria.locator(".in-progress").count(), 1);
+}
 const inventory=require('./task-refs.json');assert.deepEqual([...refs].sort(),inventory.filter(r=>r.startsWith(prefix)).sort(),'Missing or extra references: '+prefix);
 assert.ok((await detail.locator('[data-part="flow-heading"]').textContent()).startsWith(prefix+'1 ·'));assert.ok((await detail.locator('[data-part="requirements"] summary').textContent()).startsWith(prefix+'2 ·'));if(i!==6){const actual=await detail.locator('[data-part="steps"] .flow-node:not(.flow-outcome) .item-ref').allTextContents();const ordered=await page.evaluate(index=>(executionOrder[stageIds[index]]||data[index][4].map((_,j)=>j+1)).map(n=>stageIds[index]+'.1.'+n),i);assert.deepEqual(actual,ordered);}
-const nodes=detail.locator('[data-part="stage-flow"] .flow-node:visible');const expectedNodes=await page.evaluate(index=>index===gstIndex?gstForms.length+1:data[index][4].length+1,i);assert.equal(await nodes.count(),expectedNodes);
+const nodes=detail.locator('[data-part="stage-flow"] .flow-node:visible');const expectedNodes=await page.evaluate(index=>index===gstIndex?gstForms.length+2:data[index][4].length+1,i);assert.equal(await nodes.count(),expectedNodes);
 assert.ok(await nodes.evaluateAll(ns=>ns.every(n=>getComputedStyle(n).textAlign==='center'&&n.scrollWidth<=n.clientWidth+1)));
 assert.ok(await detail.locator('.flow-arrow:visible').count()>0);assert.ok(await detail.evaluate(n=>n.scrollWidth<=n.clientWidth+1));
 assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
 await detail.scrollIntoViewIfNeeded();await page.screenshot({path:'test-results/'+width+'-stage-'+i+'.png'});
 if(i===5){assert.equal(await detail.locator('[data-part="steps"] a').getAttribute('href'),'https://services.gst.gov.in/services/searchhsnsac');const scout=detail.locator('[data-part="scout-findings"]');assert.ok(await scout.isVisible());assert.ok((await scout.textContent()).includes("3.1.6 · Independent research"));assert.ok((await scout.textContent()).includes("3.1.6 · Rambo"));const memory=scout.locator(".ir-memory");assert.equal(await memory.count(),1);await memory.locator("summary").click();assert.ok(await memory.locator(".scout-body").isVisible());await memory.locator("summary").click();assert.ok(!(await memory.locator(".scout-body").isVisible()));assert.equal(await scout.locator('.scout-kpi div').count(),4);assert.ok(await scout.evaluate(n=>n.scrollWidth<=n.clientWidth+1));assert.ok(await hit.locator('.scout-meta').isVisible());}
-if(i===6){const forms=detail.locator('[data-part="gst-form-flow"] details');assert.equal(await forms.count(),12);await forms.first().locator('summary').click();assert.ok(await forms.first().getAttribute('open')!==null);}
+if(i===6){const forms=detail.locator('[data-part="gst-form-flow"] details');assert.equal(await forms.count(),12);const panNode=detail.locator('[data-part="gst-form-flow"] .in-progress-node');assert.equal(await panNode.count(),1);assert.ok((await panNode.textContent()).includes('₹1,800'));assert.ok((await panNode.textContent()).includes('Pending verification'));assert.equal(await panNode.locator('a').count(),2);await detail.locator('[data-part="requirements"] summary').click();assert.ok(await detail.locator('[data-part="docs"] .inprogress-item').count()===1);assert.equal(await detail.locator('[data-part="progress-label"]').textContent(),'2 / 8 core items ready');await detail.locator('[data-part="requirements"] summary').click();await forms.first().locator('summary').click();assert.ok(await forms.first().getAttribute('open')!==null);}
 await hit.click();assert.equal(await detail.isVisible(),false);assert.equal(await hit.getAttribute('aria-expanded'),'false');
 }
 await hits.nth(0).focus();await page.keyboard.press('Enter');await hits.nth(1).click();assert.equal(await page.locator('.inline-detail:visible').count(),2);
