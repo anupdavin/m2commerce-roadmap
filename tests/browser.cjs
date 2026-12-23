@@ -79,8 +79,10 @@ assert.deepEqual(await page.evaluate(() => [
  stageStatus("2.3", ["Ready", "Ready"]),
  stageStatus("4.1", ["Ready", "Pending", "In progress"])
 ]), ["verification-open", "done", "pending", "done", "pending", "done", "in-progress"]);
-for(let i=0;i<24;i++){
-const hit=hits.nth(i), id=await hit.getAttribute('aria-controls'), detail=page.locator('[id="'+id+'"]');
+assert.deepEqual(await page.locator('[data-group-id="1"] [data-step-id]').evaluateAll(ns=>ns.map(n=>n.dataset.stepId)),['1.2','1.1']);
+assert.ok(await page.locator('[data-group-id="1"] > .group-body > .flow-caption.reordered').isVisible());
+for(let pos=0;pos<24;pos++){
+const hit=hits.nth(pos), i=Number(await hit.getAttribute('data-index')), id=await hit.getAttribute('aria-controls'), detail=page.locator('[id="'+id+'"]');
 assert.equal(await detail.isVisible(),false);await hit.click();assert.ok(await detail.isVisible());assert.equal(await hit.getAttribute('aria-expanded'),'true');
 assert.ok(await detail.evaluate(n=>n.previousElementSibling===n.parentElement.querySelector('.hit')));
 const expected=await page.evaluate(index=>stageIds[index]+" · "+data[index][0],i);
@@ -98,7 +100,7 @@ if (prefix === "4.1.") {
  assert.equal(await criteria.locator(".in-progress").count(), 1);
 }
 const inventory=require('./task-refs.json');assert.deepEqual([...refs].sort(),inventory.filter(r=>r.startsWith(prefix)).sort(),'Missing or extra references: '+prefix);
-assert.ok((await detail.locator('[data-part="flow-heading"]').textContent()).startsWith(prefix+'1 ·'));assert.ok((await detail.locator('[data-part="requirements"] summary').textContent()).startsWith(prefix+'2 ·'));if(i!==6){const actual=await detail.locator('[data-part="steps"] .flow-node:not(.flow-outcome) .item-ref').allTextContents();const ordered=await page.evaluate(index=>(executionOrder[stageIds[index]]||data[index][4].map((_,j)=>j+1)).map(n=>stageIds[index]+'.1.'+n),i);assert.deepEqual(actual,ordered);const stepOrders=await detail.locator('[data-part="steps"] .step-order').allTextContents();assert.deepEqual(stepOrders,ordered.map((_,pos)=>'Step '+(pos+1)));const isReordered=await page.evaluate(index=>(executionOrder[stageIds[index]]||data[index][4].map((_,j)=>j+1)).some((n,pos)=>n!==pos+1),i);assert.equal(await detail.locator('[data-part="stage-flow"] > .flow-caption').textContent(),isReordered?'Step-by-step execution order · permanent IDs kept for traceability':'Step-by-step flowchart');assert.equal(await detail.locator('[data-part="stage-flow"] > .flow-caption').isVisible(),isReordered);}
+assert.ok((await detail.locator('[data-part="flow-heading"]').textContent()).startsWith(prefix+'1 ·'));assert.ok((await detail.locator('[data-part="requirements"] summary').textContent()).startsWith(prefix+'2 ·'));if(i!==6){const actual=await detail.locator('[data-part="steps"] .flow-node:not(.flow-outcome) .item-ref').allTextContents();const ordered=await page.evaluate(index=>(executionOrder[stageIds[index]]||data[index][4].map((_,j)=>j+1)).map(n=>stageIds[index]+'.1.'+n),i);assert.deepEqual(actual,ordered);const stepOrders=await detail.locator('[data-part="steps"] .step-order').allTextContents();assert.deepEqual(stepOrders,ordered.map((_,stepPos)=>'Step '+(stepPos+1)));const isReordered=await page.evaluate(index=>(executionOrder[stageIds[index]]||data[index][4].map((_,j)=>j+1)).some((n,stepPos)=>n!==stepPos+1),i);assert.equal(await detail.locator('[data-part="stage-flow"] > .flow-caption').textContent(),isReordered?'Step-by-step execution order · permanent IDs kept for traceability':'Step-by-step flowchart');assert.equal(await detail.locator('[data-part="stage-flow"] > .flow-caption').isVisible(),isReordered);}
 const nodes=detail.locator('[data-part="stage-flow"] .flow-node:visible');const expectedNodes=await page.evaluate(index=>index===gstIndex?gstForms.length+2:data[index][4].length+1,i);assert.equal(await nodes.count(),expectedNodes);
 assert.ok(await nodes.evaluateAll(ns=>ns.every(n=>getComputedStyle(n).textAlign==='center'&&n.scrollWidth<=n.clientWidth+1)));
 assert.ok(await detail.locator('.flow-arrow:visible').count()>0);assert.ok(await detail.evaluate(n=>n.scrollWidth<=n.clientWidth+1));
