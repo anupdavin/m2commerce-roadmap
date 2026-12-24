@@ -72,3 +72,10 @@ Include Taobao (淘宝) and Temu in every China-first discovery scan alongside t
 - Maintain logical sequencing invariants at both stage and step levels and assert them in `tests/structure.test.cjs` and `tests/browser.cjs`: `1.1` (`[1,2]`) → `1.2` (`[1,2]`) → `2.1`; open portal and download the HSN Excel directory before filtering/shortlisting (`3.1: [1,2,3,4,5]`); verify supplier GSTIN and obtain written quotes before comparing (`6.2: [2,1,3]`); inspect delivered goods before reconciling the domestic tax invoice and recording accepted stock (`6.6: [4,1,2,3]`); confirm Incoterms and freight before issuing an import PO (`6.8: [1,3,4,2]`); check labelling/permissions/approvals before building SKUs and capture package dimensions before margin pricing (`7.1: [1,3,5,4,2]`); confirm category/identity rules, register and add products/listings before validating payout/pickup and reviewing readiness (`8.1`, `8.2`, `8.3: [2,1,3]`). Cross-check any hard-coded `Ref 4.1.*` prerequisite references against `tests/task-refs.json`.
 - Objective logical faults in `executionOrder`, step labels, or test-covered UI consistency (where no business fact, status, spending decision, or permanent ID changes) may be fixed, committed through the tracked pre-commit/commit-msg hooks, pushed to `main`, and verified on the live GitHub Pages deployment without waiting for separate approval. Always confirm CI workflow success and run a post-deployment browser smoke test against the live URL before reporting the fix as deployed. Human approval remains mandatory for spending, purchasing, contacting suppliers, legal/status changes, or overriding failing checks.
 
+
+## Cross-repository evidence review
+
+For product selection (3.1), sourcing and procurement (6.1 through 6.8)
+or SKU pricing (7.1), use [m2-stage-review](.agents/skills/m2-stage-review/SKILL.md).
+Cite permanent task IDs in the review. A passing consistency check
+does not authorize a status change or a purchase.
